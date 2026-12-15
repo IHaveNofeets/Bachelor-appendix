@@ -1,8 +1,0 @@
-dataset1_lightAqua_2x4Brick/image_20260918_115005_539041_000777	missing: 2x2 brick with letter
-dataset1_lightAqua_2x4Brick/image_20260918_115136_036351_000813	missing: gray rock
-dataset1_lightAqua_2x4Brick/image_20260918_115850_827534_000985	missing: gray rock
-dataset1_lightAqua_2x4Brick/image_20260918_120250_422348_001080	missing: brown rock
-dataset1_lightAqua_2x4Brick/image_20260918_120450_720465_001128	missing: brown rock
-dataset1_lightAqua_2x4Brick/image_20260918_120629_519788_001167	missing: gray rock
-dataset1_lightAqua_2x4Brick/image_20260918_120906_319037_001229	missing: gray rock
-dataset1_lightAqua_2x4Brick/image_20260918_121024_217587_001260	missing: 2x2 brick with letter

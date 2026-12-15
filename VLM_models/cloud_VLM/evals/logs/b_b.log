@@ -1,3 +1,0 @@
-tokens: input_tokens=400, cache_creation_input_tokens=905540, cache_read_input_tokens=2313535, output_tokens=67733
-(cli backend: cost is the API list-price equivalent reported by claude -p, not billed)
-cost: $0.2829 total, $0.0014/sample -> ~$1.72 for 1215 samples at this rate
