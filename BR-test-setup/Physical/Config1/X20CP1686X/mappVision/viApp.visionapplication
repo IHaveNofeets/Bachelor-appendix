@@ -1,0 +1,695 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Configuration>
+  <Element ID="ViApplication" Type="visionapplication">
+    <Group ID="ImgProcessingInputs">
+      <Group ID="Input[0]">
+        <Property ID="ChannelID" Value="Enable_In_1" />
+      </Group>
+      <Group ID="Input[1]">
+        <Property ID="ChannelID" Value="NumSearchMax_In_1" />
+      </Group>
+      <Group ID="Input[2]">
+        <Property ID="ChannelID" Value="EnhancedPixelCounterInformation_In_1" />
+      </Group>
+      <Group ID="Input[3]">
+        <Property ID="ChannelID" Value="OffsetROIX_In_1" />
+      </Group>
+      <Group ID="Input[4]">
+        <Property ID="ChannelID" Value="OffsetROIY_In_1" />
+      </Group>
+      <Group ID="Input[5]">
+        <Property ID="ChannelID" Value="OffsetROIOrientation_In_1" />
+      </Group>
+      <Group ID="Input[6]">
+        <Property ID="ChannelID" Value="OffsetROIRotCenterX_In_1" />
+      </Group>
+      <Group ID="Input[7]">
+        <Property ID="ChannelID" Value="OffsetROIRotCenterY_In_1" />
+      </Group>
+    </Group>
+    <Group ID="ImageAcquisition">
+      <Group ID="ImageSettings">
+        <Property ID="ImageWidth" Value="2112" />
+        <Property ID="ImageHeight" Value="1664" />
+      </Group>
+      <Selector ID="ColorCameraMode" Value="on">
+        <Property ID="ColorGainConfig" Value="127" />
+      </Selector>
+    </Group>
+    <Group ID="VisionFunctionSet">
+      <Group ID="VisionProgramSettings">
+        <Property ID="CompilerOption" Value="0" />
+      </Group>
+      <Group ID="VfInstance[1]">
+        <Property ID="VfName" Value="VfPixelCounter_1" />
+        <Property ID="VfExecutionNr" Value="1" />
+        <Selector ID="VfType" Value="vf-pixels">
+          <Group ID="VfWirings">
+            <Group ID="Image">
+              <Property ID="ChannelVisibleInGE" Value="FALSE" />
+              <Selector ID="SourceType" Value="ImageAcquisition">
+                <Property ID="IaParameter" Value="Image01" />
+              </Selector>
+            </Group>
+            <Group ID="Enable">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+              <Selector ID="SourceType" Value="Input">
+                <Property ID="IoParameter" Value="Enable_In_1" />
+              </Selector>
+            </Group>
+            <Group ID="NumSearchMax">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+              <Selector ID="SourceType" Value="Input">
+                <Property ID="IoParameter" Value="NumSearchMax_In_1" />
+              </Selector>
+            </Group>
+            <Group ID="EnhancedPixelCounterInformation">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+              <Selector ID="SourceType" Value="Input">
+                <Property ID="IoParameter" Value="EnhancedPixelCounterInformation_In_1" />
+              </Selector>
+            </Group>
+            <Group ID="OffsetROIX">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+              <Selector ID="SourceType" Value="Input">
+                <Property ID="IoParameter" Value="OffsetROIX_In_1" />
+              </Selector>
+            </Group>
+            <Group ID="OffsetROIY">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+              <Selector ID="SourceType" Value="Input">
+                <Property ID="IoParameter" Value="OffsetROIY_In_1" />
+              </Selector>
+            </Group>
+            <Group ID="OffsetROIOrientation">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+              <Selector ID="SourceType" Value="Input">
+                <Property ID="IoParameter" Value="OffsetROIOrientation_In_1" />
+              </Selector>
+            </Group>
+            <Group ID="OffsetROIRotCenterX">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+              <Selector ID="SourceType" Value="Input">
+                <Property ID="IoParameter" Value="OffsetROIRotCenterX_In_1" />
+              </Selector>
+            </Group>
+            <Group ID="OffsetROIRotCenterY">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+              <Selector ID="SourceType" Value="Input">
+                <Property ID="IoParameter" Value="OffsetROIRotCenterY_In_1" />
+              </Selector>
+            </Group>
+            <Group ID="ZOffset">
+              <Property ID="ChannelVisibleInGE" Value="FALSE" />
+              <Selector ID="SourceType" Value="DefaultVal" />
+            </Group>
+          </Group>
+          <Group ID="VfOutputs">
+            <Group ID="NumResults">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="FunctionProcessingTime">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="ModelNumber">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="NumPixels">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="MinGray">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="MaxGray">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="MeanGray">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="DeviationGray">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="MedianGray">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="ModelArea">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="NumConnectedComponents">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="PositionX">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+            <Group ID="PositionY">
+              <Property ID="ChannelVisibleInGE" Value="TRUE" />
+            </Group>
+          </Group>
+        </Selector>
+      </Group>
+    </Group>
+    <Group ID="ImgProcessingOutputs">
+      <Group ID="Output[0]">
+        <Property ID="ChannelID" Value="NumResults_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="NumResults" />
+        </Group>
+      </Group>
+      <Group ID="Output[1]">
+        <Property ID="ChannelID" Value="FunctionProcessingTime_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="FunctionProcessingTime" />
+        </Group>
+      </Group>
+      <Group ID="Output[2]">
+        <Property ID="ChannelID" Value="ModelNumber_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="ModelNumber" />
+        </Group>
+      </Group>
+      <Group ID="Output[3]">
+        <Property ID="ChannelID" Value="NumPixels_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="NumPixels" />
+        </Group>
+      </Group>
+      <Group ID="Output[4]">
+        <Property ID="ChannelID" Value="MinGray_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="MinGray" />
+        </Group>
+      </Group>
+      <Group ID="Output[5]">
+        <Property ID="ChannelID" Value="MaxGray_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="MaxGray" />
+        </Group>
+      </Group>
+      <Group ID="Output[6]">
+        <Property ID="ChannelID" Value="MeanGray_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="MeanGray" />
+        </Group>
+      </Group>
+      <Group ID="Output[7]">
+        <Property ID="ChannelID" Value="DeviationGray_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="DeviationGray" />
+        </Group>
+      </Group>
+      <Group ID="Output[8]">
+        <Property ID="ChannelID" Value="MedianGray_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="MedianGray" />
+        </Group>
+      </Group>
+      <Group ID="Output[9]">
+        <Property ID="ChannelID" Value="ModelArea_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="ModelArea" />
+        </Group>
+      </Group>
+      <Group ID="Output[10]">
+        <Property ID="ChannelID" Value="NumConnectedComponents_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="NumConnectedComponents" />
+        </Group>
+      </Group>
+      <Group ID="Output[11]">
+        <Property ID="ChannelID" Value="PositionX_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="PositionX" />
+        </Group>
+      </Group>
+      <Group ID="Output[12]">
+        <Property ID="ChannelID" Value="PositionY_Out_1" />
+        <Group ID="VpOutputWire">
+          <Property ID="SourceVfName" Value="VfPixelCounter_1" />
+          <Property ID="VfOutputParameter" Value="PositionY" />
+        </Group>
+      </Group>
+    </Group>
+    <Group ID="ViewModelDataSet" Disabled="true">
+      <Group ID="OfflineSimulatedVC">
+        <Property ID="VCSelection" Value="gCamera" />
+      </Group>
+      <Group ID="ViewModelData[1]">
+        <Property ID="ObjectID" Value="ImageAcquisition" />
+        <Property ID="ClassId" Value="FUB" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="0" />
+            <Property ID="Y" Value="0" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[2]">
+        <Property ID="ObjectID" Value="Enable_In_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="-302" />
+            <Property ID="Y" Value="110" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[3]">
+        <Property ID="ObjectID" Value="NumSearchMax_In_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="-302" />
+            <Property ID="Y" Value="140" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[4]">
+        <Property ID="ObjectID" Value="EnhancedPixelCounterInformation_In_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="-302" />
+            <Property ID="Y" Value="170" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[5]">
+        <Property ID="ObjectID" Value="OffsetROIX_In_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="-302" />
+            <Property ID="Y" Value="200" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[6]">
+        <Property ID="ObjectID" Value="OffsetROIY_In_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="-302" />
+            <Property ID="Y" Value="230" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[7]">
+        <Property ID="ObjectID" Value="OffsetROIOrientation_In_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="-302" />
+            <Property ID="Y" Value="260" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[8]">
+        <Property ID="ObjectID" Value="OffsetROIRotCenterX_In_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="-302" />
+            <Property ID="Y" Value="290" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[9]">
+        <Property ID="ObjectID" Value="OffsetROIRotCenterY_In_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="-302" />
+            <Property ID="Y" Value="320" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[10]">
+        <Property ID="ObjectID" Value="VfPixelCounter_1" />
+        <Property ID="ClassId" Value="FUB" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="98" />
+            <Property ID="Y" Value="245" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[11]">
+        <Property ID="ObjectID" Value="NumResults_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="110" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[12]">
+        <Property ID="ObjectID" Value="FunctionProcessingTime_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="140" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[13]">
+        <Property ID="ObjectID" Value="ModelNumber_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="170" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[14]">
+        <Property ID="ObjectID" Value="NumPixels_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="200" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[15]">
+        <Property ID="ObjectID" Value="MinGray_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="230" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[16]">
+        <Property ID="ObjectID" Value="MaxGray_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="260" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[17]">
+        <Property ID="ObjectID" Value="MeanGray_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="290" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[18]">
+        <Property ID="ObjectID" Value="DeviationGray_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="320" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[19]">
+        <Property ID="ObjectID" Value="MedianGray_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="350" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[20]">
+        <Property ID="ObjectID" Value="ModelArea_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="380" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[21]">
+        <Property ID="ObjectID" Value="NumConnectedComponents_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="410" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[22]">
+        <Property ID="ObjectID" Value="PositionX_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="440" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[23]">
+        <Property ID="ObjectID" Value="PositionY_Out_1" />
+        <Property ID="ClassId" Value="Channel" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="498" />
+            <Property ID="Y" Value="470" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[24]">
+        <Property ID="ObjectID" Value="VP.VP.Enable_In_1.VF.VfPixelCounter_1.Enable" />
+        <Property ID="ClassId" Value="Wire" />
+      </Group>
+      <Group ID="ViewModelData[25]">
+        <Property ID="ObjectID" Value="VP.VP.NumSearchMax_In_1.VF.VfPixelCounter_1.NumSearchMax" />
+        <Property ID="ClassId" Value="Wire" />
+      </Group>
+      <Group ID="ViewModelData[26]">
+        <Property ID="ObjectID" Value="VP.VP.EnhancedPixelCounterInformation_In_1.VF.VfPixelCounter_1.EnhancedPixelCounterInformation" />
+        <Property ID="ClassId" Value="Wire" />
+      </Group>
+      <Group ID="ViewModelData[27]">
+        <Property ID="ObjectID" Value="VP.VP.OffsetROIX_In_1.VF.VfPixelCounter_1.OffsetROIX" />
+        <Property ID="ClassId" Value="Wire" />
+      </Group>
+      <Group ID="ViewModelData[28]">
+        <Property ID="ObjectID" Value="VP.VP.OffsetROIY_In_1.VF.VfPixelCounter_1.OffsetROIY" />
+        <Property ID="ClassId" Value="Wire" />
+      </Group>
+      <Group ID="ViewModelData[29]">
+        <Property ID="ObjectID" Value="VP.VP.OffsetROIOrientation_In_1.VF.VfPixelCounter_1.OffsetROIOrientation" />
+        <Property ID="ClassId" Value="Wire" />
+      </Group>
+      <Group ID="ViewModelData[30]">
+        <Property ID="ObjectID" Value="VP.VP.OffsetROIRotCenterX_In_1.VF.VfPixelCounter_1.OffsetROIRotCenterX" />
+        <Property ID="ClassId" Value="Wire" />
+      </Group>
+      <Group ID="ViewModelData[31]">
+        <Property ID="ObjectID" Value="VP.VP.OffsetROIRotCenterY_In_1.VF.VfPixelCounter_1.OffsetROIRotCenterY" />
+        <Property ID="ClassId" Value="Wire" />
+      </Group>
+      <Group ID="ViewModelData[32]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.NumResults.VP.VP.NumResults_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="373" />
+            <Property ID="Y" Value="155" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="442" />
+            <Property ID="Y" Value="110" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[33]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.FunctionProcessingTime.VP.VP.FunctionProcessingTime_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="372" />
+            <Property ID="Y" Value="170" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="443" />
+            <Property ID="Y" Value="140" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[34]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.ModelNumber.VP.VP.ModelNumber_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="372" />
+            <Property ID="Y" Value="200" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="443" />
+            <Property ID="Y" Value="170" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[35]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.NumPixels.VP.VP.NumPixels_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="372" />
+            <Property ID="Y" Value="215" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="443" />
+            <Property ID="Y" Value="200" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[36]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.MinGray.VP.VP.MinGray_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="372" />
+            <Property ID="Y" Value="230" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="444" />
+            <Property ID="Y" Value="230" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[37]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.MaxGray.VP.VP.MaxGray_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="372" />
+            <Property ID="Y" Value="245" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="443" />
+            <Property ID="Y" Value="260" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[38]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.MeanGray.VP.VP.MeanGray_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="372" />
+            <Property ID="Y" Value="260" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="443" />
+            <Property ID="Y" Value="290" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[39]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.DeviationGray.VP.VP.DeviationGray_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="373" />
+            <Property ID="Y" Value="275" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="442" />
+            <Property ID="Y" Value="320" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[40]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.MedianGray.VP.VP.MedianGray_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="375" />
+            <Property ID="Y" Value="290" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="441" />
+            <Property ID="Y" Value="350" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[41]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.ModelArea.VP.VP.ModelArea_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="376" />
+            <Property ID="Y" Value="305" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="439" />
+            <Property ID="Y" Value="380" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[42]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.NumConnectedComponents.VP.VP.NumConnectedComponents_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="378" />
+            <Property ID="Y" Value="320" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="437" />
+            <Property ID="Y" Value="410" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[43]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.PositionX.VP.VP.PositionX_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="380" />
+            <Property ID="Y" Value="335" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="435" />
+            <Property ID="Y" Value="440" />
+          </Group>
+        </Group>
+      </Group>
+      <Group ID="ViewModelData[44]">
+        <Property ID="ObjectID" Value="VF.VfPixelCounter_1.PositionY.VP.VP.PositionY_Out_1" />
+        <Property ID="ClassId" Value="Wire" />
+        <Group ID="Positioning">
+          <Group ID="Point[1]">
+            <Property ID="X" Value="383" />
+            <Property ID="Y" Value="350" />
+          </Group>
+          <Group ID="Point[2]">
+            <Property ID="X" Value="433" />
+            <Property ID="Y" Value="470" />
+          </Group>
+        </Group>
+      </Group>
+    </Group>
+  </Element>
+</Configuration>

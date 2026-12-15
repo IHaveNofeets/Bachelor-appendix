@@ -1,0 +1,29 @@
+dataset1_lightAqua_2x4Brick/image_20260918_115005_539041_000777	5 classes: 2x2 brick, 2x4 brick, brown rock, gray rock, slide
+dataset1_lightAqua_2x4Brick/image_20260918_115136_036351_000813	5 classes: 2x2 brick, 2x2 brick with letter, 2x4 brick, brown rock, slide
+dataset1_lightAqua_2x4Brick/image_20260918_115850_827534_000985	5 classes: 2x2 brick, 2x2 brick with letter, 2x4 brick, brown rock, slide
+dataset1_lightAqua_2x4Brick/image_20260918_120250_422348_001080	5 classes: 2x2 brick, 2x2 brick with letter, 2x4 brick, gray rock, slide
+dataset1_lightAqua_2x4Brick/image_20260918_120450_720465_001128	5 classes: 2x2 brick, 2x2 brick with letter, 2x4 brick, gray rock, slide
+dataset1_lightAqua_2x4Brick/image_20260918_120629_519788_001167	5 classes: 2x2 brick, 2x2 brick with letter, 2x4 brick, brown rock, slide
+dataset1_lightAqua_2x4Brick/image_20260918_120906_319037_001229	5 classes: 2x2 brick, 2x2 brick with letter, 2x4 brick, brown rock, slide
+dataset1_lightAqua_2x4Brick/image_20260918_121024_217587_001260	5 classes: 2x2 brick, 2x4 brick, brown rock, gray rock, slide
+dataset2_lightAqua_playgroundSlide/image_20260918_135755_723002_000897	3 classes: 2x2 brick, brown rock, slide
+dataset2_lightAqua_playgroundSlide/image_20260918_140240_630355_001010	3 classes: 2x2 brick, 2x4 brick, slide
+dataset2_lightAqua_playgroundSlide/image_20260918_140427_331428_001052	3 classes: 2x2 brick, brown rock, slide
+dataset2_lightAqua_playgroundSlide/image_20260918_140432_332176_001054	3 classes: 2x2 brick with letter, brown rock, slide
+dataset2_lightAqua_playgroundSlide/image_20260918_140656_533823_001111	3 classes: 2x2 brick with letter, 2x4 brick, slide
+dataset3_darkTan_rockPanel/image_20260918_144908_867800_000906	4 classes: 2x2 brick with letter, 2x4 brick, brown rock, gray rock
+dataset3_darkTan_rockPanel/image_20260918_145115_171551_000956	4 classes: 2x2 brick with letter, brown rock, gray rock, slide
+dataset3_darkTan_rockPanel/image_20260918_145120_271328_000958	4 classes: 2x2 brick, 2x4 brick, brown rock, slide
+dataset3_darkTan_rockPanel/image_20260918_145246_274423_000992	4 classes: 2x2 brick, 2x4 brick, brown rock, slide
+dataset3_darkTan_rockPanel/image_20260918_145746_080860_001111	4 classes: 2x2 brick, 2x2 brick with letter, brown rock, gray rock
+dataset4_darkGray_rockPanel/image_20260921_095205_852186_001010	3 classes: 2x4 brick, brown rock, gray rock
+dataset4_darkGray_rockPanel/image_20260921_095456_357535_001077	3 classes: brown rock, gray rock, slide
+dataset4_darkGray_rockPanel/image_20260921_095458_957550_001078	3 classes: brown rock, gray rock, slide
+dataset4_darkGray_rockPanel/image_20260921_095708_461438_001129	3 classes: 2x2 brick, gray rock, slide
+dataset4_darkGray_rockPanel/image_20260921_095806_961887_001152	3 classes: 2x4 brick, brown rock, gray rock
+dataset4_darkGray_rockPanel/image_20260921_095942_764421_001190	3 classes: 2x4 brick, brown rock, gray rock
+dataset4_darkGray_rockPanel/image_20260921_100008_265293_001200	3 classes: 2x2 brick, gray rock, slide
+dataset4_darkGray_rockPanel/image_20260921_100109_266825_001224	3 classes: 2x4 brick, brown rock, gray rock
+dataset4_darkGray_rockPanel/image_20260921_100215_068636_001250	3 classes: 2x2 brick, 2x2 brick with letter, gray rock
+dataset5_multiColored_2x2Brick_wLetters/image_20260921_105458_013220_001097	4 classes: 2x2 brick with letter, 2x4 brick, gray rock, slide
+dataset5_multiColored_2x2Brick_wLetters/image_20260921_105710_317298_001148	4 classes: 2x2 brick, 2x2 brick with letter, 2x4 brick, slide

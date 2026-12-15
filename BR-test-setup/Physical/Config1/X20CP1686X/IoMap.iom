@@ -1,0 +1,19 @@
+VAR_CONFIG
+	::gCameraImageAcquisition AT %QX."VSC523F16.022P-000".ImageAcquisition;
+	::gCameraImageAcquisitionReady AT %IX."VSC523F16.022P-000".ImageAcquisitionReady;
+	::gCameraStatus AT %ID."VSC523F16.022P-000".CameraStatus;
+	::gCameraAcceptedAcquisitionCnt AT %IB."VSC523F16.022P-000".AcceptedAcquisitionCnt;
+	::gCameraCompletedAcquisitionCnt AT %IB."VSC523F16.022P-000".CompletedAcquisitionCnt;
+	::gCameraImageProcessingActive AT %IX."VSC523F16.022P-000".ImageProcessingActive;
+	::gCameraImageNettime AT %ID."VSC523F16.022P-000".ImageNettime;
+	::gCameraFailedAcquisitionCnt AT %IB."VSC523F16.022P-000".FailedAcquisitionCnt;
+	::gCameraLightWarningCnt AT %IB."VSC523F16.022P-000".LightWarningCnt;
+	::gCameraReadGainLevel AT %IB."VSC523F16.022P-000".ReadGainLevel;
+	::gCameraReadExposureTime AT %ID."VSC523F16.022P-000".ReadExposureTime;
+	::gCameraSearchAcquisitionSettings AT %QX."VSC523F16.022P-000".SearchAcquisitionSettings;
+	::gCameraGainLevel AT %QB."VSC523F16.022P-000".GainLevel;
+	::gCameraExposureTime AT %QD."VSC523F16.022P-000".ExposureTime01;
+	::gCameraFlashColor AT %QB."VSC523F16.022P-000".FlashColor01;
+	::gCameraFlashSegment AT %QB."VSC523F16.022P-000".FlashSegment01;
+	::Motion:fbCamera.Focus AT %QW."VSC523F16.022P-000".SetFocus;
+END_VAR

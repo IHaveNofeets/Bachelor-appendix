@@ -1,0 +1,18 @@
+VAR
+	sEncoder : LREAL;
+	MC_MoveAbsolute_0 : MC_MoveAbsolute;
+	lastEncoder : INT;
+	MC_Halt_0 : MC_Halt;
+	number : USINT;
+	MC_Home_0 : MC_Home;
+	MC_BR_ReadCyclicPosition_0 : MC_BR_ReadCyclicPosition;
+	MC_BR_ProcessParID_AcpAx_0 : MC_BR_ProcessParID_AcpAx;
+	ProccessParID : McAcpAxProcessParIDType;
+	kiloHz : REAL := 20000;
+	fbCamera : Camera;
+	fbMotor : Motor;
+	run : BOOL := FALSE;
+	timer : TON;
+	state : MAIN_STATES := STATE_PREINIT;
+	setting : Settings;
+END_VAR

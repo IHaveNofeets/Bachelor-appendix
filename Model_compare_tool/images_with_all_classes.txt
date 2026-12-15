@@ -1,0 +1,1 @@
+# images whose ground truth contains every class (2x2 brick, 2x2 brick with letter, 2x4 brick, brown rock, gray rock, slide)

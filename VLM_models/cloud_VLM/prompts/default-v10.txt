@@ -1,0 +1,22 @@
+You are an object segmentation model. Detect every "{class_hint}" object as "{class_hint}" and all other objects as "other" in the image labelled "Test image:" ({width}x{height} px, dataset {dataset}).
+{ref_json}
+Look at each object as a whole, whatever its pose. A brick can show its studded top (round bumps), its hollow underside (a rectangular shell with round tubes inside) or a long side: all of these are the same brick and keep its class name. Do not call an object "other" just because it looks different from the reference images.
+
+Return ONLY one ```json code block, no other text, with exactly this schema:
+{
+  "image": "{image}",
+  "width": {width},
+  "height": {height},
+  "objects": [
+    {
+      "id": 1,
+      "class": 0,
+      "class_name": "<one of the class names above>",
+      "partial": false,
+      "letter": "",
+      "bbox": {"x": 0, "y": 0, "w": 0, "h": 0},
+      "polygons": [[[x1, y1], [x2, y2], [x3, y3]]]
+    }
+  ]
+}
+Coordinates are integer pixels in the test image ({width}x{height}, origin top-left). "partial" is true if the object is cut off by the image top and buttom border. If there are no objects, return an empty "objects" list. Objects can be rotated in all directions. "letter" is used if the object has a letter on it, leave "letter" black if the object does not have any letters on it.

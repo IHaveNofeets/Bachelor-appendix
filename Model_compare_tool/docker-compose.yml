@@ -1,0 +1,15 @@
+services:
+  mastercompare:
+    build: .
+    image: mastercompare
+    ports:
+      - "8800:8800"
+    volumes:
+      # the Dataset folder on the Docker host (contains testImages, output, outputFromServer ...).
+      # Set it with DATASET_DIR=/path docker compose up -d --build, or in a .env file next to this file.
+      - ${DATASET_DIR:-/srv/Dataset}:/data
+      - mc-state:/state
+    restart: unless-stopped
+
+volumes:
+  mc-state:

@@ -1,0 +1,23 @@
+
+VAR
+	gCameraImageAcquisition : BOOL;
+	gCameraImageAcquisitionReady : BOOL;
+	gCameraStatus : UDINT;
+	gCameraAcceptedAcquisitionCnt : USINT;
+	gCameraCompletedAcquisitionCnt : USINT;
+	gCameraImageProcessingActive : BOOL;
+	gCameraImageNettime : DINT;
+	gCameraFailedAcquisitionCnt : USINT;
+	gCameraLightWarningCnt : USINT;
+	gCameraReadGainLevel : USINT;
+	gCameraReadExposureTime : UDINT;
+	gCameraSearchAcquisitionSettings : BOOL;
+	gCameraGainLevel : USINT;
+	gCameraExposureTime : UDINT;
+	gCameraFlashColor : USINT;
+	gCameraFlashSegment : USINT;
+END_VAR
+
+VAR CONSTANT
+
+END_VAR

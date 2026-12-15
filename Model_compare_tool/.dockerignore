@@ -1,0 +1,9 @@
+.cache
+__pycache__
+*.pyc
+*.log
+gt_edits.jsonl
+config.json
+start.bat
+README.md
+.git

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?AutomationStudio FileVersion="4.9"?>
+<BR.AS.HardwareTopology>
+  <TimeStamps>
+    <TimeStamp LogicalPath="Config1.Hardware.hw" LastWriteTime="09/08/2026 10:06:20" />
+  </TimeStamps>
+  <Modules>
+    <Module Name="X20CP1686X" Type="X20CP1686X" X="100" Y="100" />
+    <Module Name="VSC122A25.051P-000" Type="VSC122A25.051P-000" X="445.2" Y="138.300049" />
+    <Module Name="8EI2X2MWT10.xxxx-1" Type="8EI2X2MWT10.xxxx-1" X="281.900024" Y="343.1" />
+    <Module Name="8LSA25.D8060S000-3_a" Type="8LSA25.D8060S000-3" X="481.800018" Y="535" />
+  </Modules>
+  <Links>
+    <Link From="8EI2X2MWT10.xxxx-1" To="X20CP1686X" FromPort="PLK1" ToPort="IF3" IsRoutedByUser="False">
+      <Point X="289.600037" Y="353.6" />
+      <Point X="289.600037" Y="353.6" />
+      <Point X="289.600037" Y="342.6" />
+      <Point X="289.600037" Y="335" />
+      <Point X="156" Y="335" />
+      <Point X="156" Y="200" />
+      <Point X="156" Y="187" />
+      <Point X="156" Y="187" />
+    </Link>
+    <Link From="8EI2X2MWT10.xxxx-1" To="VSC122A25.051P-000" FromPort="PLK2" ToPort="PLK1" IsRoutedByUser="False">
+      <Point X="298.000031" Y="353.6" />
+      <Point X="298.000031" Y="353.6" />
+      <Point X="298.000031" Y="342.6" />
+      <Point X="298.000031" Y="335" />
+      <Point X="463.2" Y="335" />
+      <Point X="463.2" Y="261.300049" />
+      <Point X="463.2" Y="256.300049" />
+      <Point X="463.2" Y="256.300049" />
+    </Link>
+    <Link From="8EI2X2MWT10.xxxx-1" To="8LSA25.D8060S000-3_a" FromPort="MT1" ToPort="MT" IsRoutedByUser="False">
+      <Point X="308.500031" Y="489.400024" />
+      <Point X="308.500031" Y="489.400024" />
+      <Point X="328.500031" Y="489.400024" />
+      <Point X="511.000031" Y="489.400024" />
+      <Point X="511.000031" Y="534.7" />
+      <Point X="511.000031" Y="539.7" />
+      <Point X="511.000031" Y="539.7" />
+    </Link>
+  </Links>
+  <InfoElements />
+</BR.AS.HardwareTopology>

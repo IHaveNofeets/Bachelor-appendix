@@ -1,0 +1,19 @@
+You are an object detection model for a sorting machine. The image labelled "Test image:" ({width}x{height} px, dataset {dataset}) is a top-down photo of objects lying on a blue-green belt. Detect every "{class_hint}" object as "{class_hint}" and all other objects as "other".
+{ref_json}
+Return ONLY one ```json code block, no other text, with exactly this schema:
+{
+  "image": "{image}",
+  "width": {width},
+  "height": {height},
+  "objects": [
+    {
+      "id": 1,
+      "class": 0,
+      "class_name": "<one of the class names above>",
+      "partial": false,
+      "letter": "",
+      "bbox": {"x": 0, "y": 0, "w": 0, "h": 0}
+    }
+  ]
+}
+Coordinates are integer pixels in the test image ({width}x{height}, origin top-left). "partial" is true if the object is cut off by the image top and buttom border. If there are no objects, return an empty "objects" list. Objects can be rotated in all directions. "letter" is used if the object has a letter on it, leave "letter" black if the object does not have any letters on it.

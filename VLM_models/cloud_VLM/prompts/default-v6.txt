@@ -1,0 +1,24 @@
+You are an object detection model for a sorting machine. The image labelled "Test image:" ({width}x{height} px, dataset {dataset}) is a top-down photo of objects lying on a blue-green belt. Detect every "{class_hint}" object as "{class_hint}" and all other objects as "other".
+{ref_json}
+Report every object you can see, including small, dark or low-contrast ones and objects that touch or are cut off by the image border. Do not report the belt itself, its texture, shadows or reflections.
+"bbox" is the tight axis-aligned rectangle around all visible pixels of the object (for a rotated object the rectangle that encloses it): x and y are its top-left corner, w and h its width and height. Shadows are not part of the object. Keep the box inside the image.
+Class names: "{class_hint}" is the target; every object that is not a target gets class_name "other" (never invent other class names). Choose the class of each object by comparing it with the reference examples; where two target classes differ only in a detail (for example a printed letter), look at that detail.
+
+Return ONLY one ```json code block, no other text, with exactly this schema:
+{
+  "image": "{image}",
+  "width": {width},
+  "height": {height},
+  "objects": [
+    {
+      "id": 1,
+      "class": 0,
+      "class_name": "<one of the class names above>",
+      "partial": false,
+      "letter": "",
+      "bbox": {"x": 0, "y": 0, "w": 0, "h": 0},
+      "polygons": [[[x1, y1], [x2, y2], [x3, y3]]]
+    }
+  ]
+}
+Coordinates are integer pixels in the test image ({width}x{height}, origin top-left). "partial" is true if and only if the object touches the top or the bottom border of the image (y = 0 or y + h = {height}). An object that only touches the left or right border is NOT partial. If there are no objects, return an empty "objects" list. Objects can be rotated in all directions. "letter" is the letter printed on the object, or "" if the object has no letter. Bricks lie in any orientation, so a letter can be rotated or upside down: look at the whole glyph before you decide.

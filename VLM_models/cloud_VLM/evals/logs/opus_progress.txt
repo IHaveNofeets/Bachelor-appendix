@@ -1,0 +1,9 @@
+19:23 finished o_default_v0_hard40
+19:29 finished o_default_v16_hard40
+19:32 finished o_bbox_v0_hard40
+19:35 finished o_bbox_v16_hard40
+19:35 OPUS BATCH DONE
+23:39 finished o_default_v16_devA
+23:42 finished o_bbox_v0_devA
+23:46 OPUS DEVA DONE
+04:13 OPUS V21 DONE

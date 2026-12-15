@@ -1,0 +1,214 @@
+200 samples selected, running 200 with claude-haiku-5-5 -> E:\Dataset\output\websiteAPI\h_bbox_v0_holdH
+[1/200] #31 dataset1_lightAqua_2x4Brick/image_20260918_112242_610260_000129: ok (10.7s) in=2+cache 0r/9550w out=476 | ETA ~Wed 19:48 (11m 50s left)
+[2/200] #9 dataset1_lightAqua_2x4Brick/image_20260918_111847_225704_000036: ok (11.4s) in=2+cache 5001r/4549w out=510 | ETA ~Wed 19:48 (12m 09s left)
+[3/200] #28 dataset1_lightAqua_2x4Brick/image_20260918_112121_515566_000097: ok (13.9s) in=2+cache 0r/9549w out=1270 | ETA ~Wed 19:49 (13m 08s left)
+[4/200] #37 dataset1_lightAqua_2x4Brick/image_20260918_112433_803638_000173: ok (6.8s) in=2+cache 5001r/4549w out=394 | ETA ~Wed 19:47 (11m 39s left)
+[5/200] #47 dataset1_lightAqua_2x4Brick/image_20260918_112638_494867_000222: ok (8.3s) in=2+cache 5001r/4546w out=343 | ETA ~Wed 19:47 (11m 04s left)
+[autolimit] 5h 56% (resets 23:10); 7d 54% (resets Mon 09 Nov 00:00) -> calibrating
+[6/200] #56 dataset1_lightAqua_2x4Brick/image_20260918_112852_287205_000275: ok (6.8s) in=2+cache 5001r/4549w out=282 | ETA ~Wed 19:46 (10m 24s left)
+[7/200] #65 dataset1_lightAqua_2x4Brick/image_20260918_113141_678207_000342: ok (7.1s) in=2+cache 5001r/4553w out=561 | ETA ~Wed 19:46 (9m 57s left)
+[8/200] #64 dataset1_lightAqua_2x4Brick/image_20260918_113139_178642_000341: ok (7.5s) in=2+cache 5001r/4549w out=529 | ETA ~Wed 19:46 (9m 40s left)
+[9/200] #67 dataset1_lightAqua_2x4Brick/image_20260918_113149_178079_000345: ok (6.8s) in=2+cache 5001r/4552w out=378 | ETA ~Wed 19:45 (9m 21s left)
+[10/200] #66 dataset1_lightAqua_2x4Brick/image_20260918_113146_677645_000344: ok (8.3s) in=2+cache 5001r/4553w out=545 | ETA ~Wed 19:45 (9m 15s left)
+[autolimit] 5h 56% (resets 23:10), 0.20%/test; 7d 54% (resets Mon 09 Nov 00:00), 0.20%/test -> room for ~120 more tests (keeping 20% of each window free)
+[11/200] #92 dataset1_lightAqua_2x4Brick/image_20260918_113617_567319_000451: ok (6.9s) in=2+cache 5001r/4556w out=344 | ETA: the weekly limit stops the run first
+[12/200] #77 dataset1_lightAqua_2x4Brick/image_20260918_113338_373424_000388: ok (7.2s) in=2+cache 5001r/4546w out=334 | ETA: the weekly limit stops the run first
+[13/200] #82 dataset1_lightAqua_2x4Brick/image_20260918_113435_971543_000411: ok (9.7s) in=2+cache 5001r/4552w out=960 | ETA: the weekly limit stops the run first
+[14/200] #125 dataset1_lightAqua_2x4Brick/image_20260918_114343_050445_000627: ok (8.0s) in=2+cache 5001r/4547w out=467 | ETA: the weekly limit stops the run first
+[15/200] #94 dataset1_lightAqua_2x4Brick/image_20260918_113632_666401_000457: ok (10.9s) in=2+cache 5001r/4554w out=1282 | ETA: the weekly limit stops the run first
+[16/200] #141 dataset1_lightAqua_2x4Brick/image_20260918_114711_041758_000708: ok (8.3s) in=2+cache 5001r/4547w out=610 | ETA: the weekly limit stops the run first
+[17/200] #143 dataset1_lightAqua_2x4Brick/image_20260918_114749_040963_000723: ok (5.8s) in=2+cache 5001r/4546w out=96 | ETA: the weekly limit stops the run first
+[18/200] #144 dataset1_lightAqua_2x4Brick/image_20260918_114806_740445_000730: ok (10.7s) in=2+cache 5001r/4550w out=1032 | ETA: the weekly limit stops the run first
+[19/200] #146 dataset1_lightAqua_2x4Brick/image_20260918_114900_239963_000751: ok (10.8s) in=2+cache 5001r/4547w out=1157 | ETA: the weekly limit stops the run first
+[20/200] #156 dataset1_lightAqua_2x4Brick/image_20260918_115115_836432_000805: ok (9.5s) in=2+cache 5001r/4546w out=826 | ETA: the weekly limit stops the run first
+[21/200] #173 dataset1_lightAqua_2x4Brick/image_20260918_115506_431832_000896: ok (8.5s) in=2+cache 5001r/4550w out=624 | ETA: the weekly limit stops the run first
+[22/200] #172 dataset1_lightAqua_2x4Brick/image_20260918_115441_135945_000886: ok (10.6s) in=2+cache 5001r/4549w out=1058 | ETA: the weekly limit stops the run first
+[23/200] #158 dataset1_lightAqua_2x4Brick/image_20260918_115123_336760_000808: ok (11.8s) in=2+cache 5001r/4555w out=1411 | ETA: the weekly limit stops the run first
+[24/200] #188 dataset1_lightAqua_2x4Brick/image_20260918_115850_827534_000985: ok (8.7s) in=2+cache 5001r/4549w out=618 | ETA: the weekly limit stops the run first
+[25/200] #180 dataset1_lightAqua_2x4Brick/image_20260918_115652_029408_000938: ok (12.3s) in=2+cache 5001r/4549w out=1443 | ETA: the weekly limit stops the run first
+[26/200] #199 dataset1_lightAqua_2x4Brick/image_20260918_120031_025941_001025: ok (12.4s) in=2+cache 5001r/4545w out=1473 | ETA: the weekly limit stops the run first
+[27/200] #201 dataset1_lightAqua_2x4Brick/image_20260918_120048_525965_001032: ok (7.3s) in=2+cache 5001r/4547w out=458 | ETA: the weekly limit stops the run first
+[28/200] #213 dataset1_lightAqua_2x4Brick/image_20260918_120215_222816_001066: ok (8.1s) in=2+cache 5001r/4547w out=623 | ETA: the weekly limit stops the run first
+[29/200] #211 dataset1_lightAqua_2x4Brick/image_20260918_120151_923667_001057: ok (10.8s) in=2+cache 5001r/4547w out=1110 | ETA: the weekly limit stops the run first
+[30/200] #227 dataset1_lightAqua_2x4Brick/image_20260918_120450_720465_001128: ok (10.3s) in=2+cache 5001r/4549w out=1158 | ETA: the weekly limit stops the run first
+[31/200] #230 dataset1_lightAqua_2x4Brick/image_20260918_120518_320639_001139: ok (6.5s) in=2+cache 5001r/4548w out=393 | ETA: the weekly limit stops the run first
+[32/200] #238 dataset1_lightAqua_2x4Brick/image_20260918_120700_319122_001179: ok (8.2s) in=2+cache 5001r/4545w out=483 | ETA: the weekly limit stops the run first
+[33/200] #236 dataset1_lightAqua_2x4Brick/image_20260918_120629_519788_001167: ok (12.4s) in=2+cache 5001r/4553w out=1548 | ETA: the weekly limit stops the run first
+[34/200] #243 dataset1_lightAqua_2x4Brick/image_20260918_120808_419141_001206: ok (11.1s) in=2+cache 5001r/4552w out=1430 | ETA: the weekly limit stops the run first
+[35/200] #247 dataset1_lightAqua_2x4Brick/image_20260918_120828_619182_001214: ok (7.3s) in=2+cache 5001r/4549w out=573 | ETA: the weekly limit stops the run first
+[36/200] #249 dataset1_lightAqua_2x4Brick/image_20260918_120936_418657_001241: ok (7.2s) in=2+cache 5001r/4551w out=262 | ETA: the weekly limit stops the run first
+[37/200] #256 dataset1_lightAqua_2x4Brick/image_20260918_121106_717974_001277: ok (7.0s) in=2+cache 5001r/4548w out=210 | ETA: the weekly limit stops the run first
+[38/200] #262 dataset1_lightAqua_2x4Brick/image_20260918_121245_716768_001316: ok (7.8s) in=2+cache 5001r/4549w out=345 | ETA: the weekly limit stops the run first
+[39/200] #264 dataset1_lightAqua_2x4Brick/image_20260918_121317_015616_001328: ok (8.7s) in=2+cache 5001r/4550w out=582 | ETA: the weekly limit stops the run first
+[40/200] #267 dataset1_lightAqua_2x4Brick/image_20260918_121334_617475_001335: ok (9.9s) in=2+cache 5001r/4548w out=1221 | ETA: the weekly limit stops the run first
+[41/200] #279 dataset2_lightAqua_playgroundSlide/image_20260918_132212_480547_000055: ok (8.3s) in=2+cache 0r/9420w out=268 | ETA: the weekly limit stops the run first
+[42/200] #278 dataset2_lightAqua_playgroundSlide/image_20260918_132157_179974_000049: ok (10.3s) in=2+cache 0r/9420w out=329 | ETA: the weekly limit stops the run first
+[43/200] #300 dataset2_lightAqua_playgroundSlide/image_20260918_132656_884268_000167: ok (6.9s) in=2+cache 4869r/4550w out=212 | ETA: the weekly limit stops the run first
+[44/200] #305 dataset2_lightAqua_playgroundSlide/image_20260918_132742_285508_000185: ok (6.8s) in=2+cache 4869r/4547w out=212 | ETA: the weekly limit stops the run first
+[45/200] #308 dataset2_lightAqua_playgroundSlide/image_20260918_132832_786506_000205: ok (6.5s) in=2+cache 4869r/4550w out=270 | ETA: the weekly limit stops the run first
+[46/200] #322 dataset2_lightAqua_playgroundSlide/image_20260918_133046_589348_000258: ok (6.5s) in=2+cache 4869r/4546w out=210 | ETA: the weekly limit stops the run first
+[47/200] #329 dataset2_lightAqua_playgroundSlide/image_20260918_133249_290804_000306: ok (6.4s) in=2+cache 4869r/4550w out=269 | ETA: the weekly limit stops the run first
+[48/200] #325 dataset2_lightAqua_playgroundSlide/image_20260918_133153_690848_000284: ok (7.0s) in=2+cache 4869r/4553w out=152 | ETA: the weekly limit stops the run first
+[49/200] #334 dataset2_lightAqua_playgroundSlide/image_20260918_133340_892490_000326: ok (6.8s) in=2+cache 4869r/4556w out=211 | ETA: the weekly limit stops the run first
+[50/200] #340 dataset2_lightAqua_playgroundSlide/image_20260918_133446_394446_000352: ok (6.5s) in=2+cache 4869r/4548w out=210 | ETA: the weekly limit stops the run first
+[51/200] #336 dataset2_lightAqua_playgroundSlide/image_20260918_133408_393118_000337: ok (7.0s) in=2+cache 4869r/4550w out=271 | ETA: the weekly limit stops the run first
+[52/200] #344 dataset2_lightAqua_playgroundSlide/image_20260918_133516_894096_000364: ok (6.2s) in=2+cache 4869r/4550w out=153 | ETA: the weekly limit stops the run first
+[53/200] #360 dataset2_lightAqua_playgroundSlide/image_20260918_133922_498282_000460: ok (7.4s) in=2+cache 4869r/4547w out=153 | ETA: the weekly limit stops the run first
+[54/200] #357 dataset2_lightAqua_playgroundSlide/image_20260918_133854_400084_000449: ok (7.7s) in=2+cache 4869r/4555w out=211 | ETA: the weekly limit stops the run first
+[55/200] #373 dataset2_lightAqua_playgroundSlide/image_20260918_134119_002079_000506: ok (6.4s) in=2+cache 4869r/4550w out=152 | ETA: the weekly limit stops the run first
+[56/200] #382 dataset2_lightAqua_playgroundSlide/image_20260918_134301_903851_000547: ok (5.7s) in=2+cache 4869r/4555w out=152 | ETA: the weekly limit stops the run first
+[57/200] #387 dataset2_lightAqua_playgroundSlide/image_20260918_134503_405955_000595: ok (6.2s) in=2+cache 4869r/4549w out=152 | ETA: the weekly limit stops the run first
+[58/200] #392 dataset2_lightAqua_playgroundSlide/image_20260918_134543_507150_000611: ok (6.6s) in=2+cache 4869r/4551w out=211 | ETA: the weekly limit stops the run first
+[59/200] #393 dataset2_lightAqua_playgroundSlide/image_20260918_134546_006324_000612: ok (7.5s) in=2+cache 4869r/4549w out=212 | ETA: the weekly limit stops the run first
+[60/200] #394 dataset2_lightAqua_playgroundSlide/image_20260918_134548_506761_000613: ok (7.2s) in=2+cache 4869r/4552w out=210 | ETA: the weekly limit stops the run first
+[61/200] #395 dataset2_lightAqua_playgroundSlide/image_20260918_134606_305642_000620: ok (6.7s) in=2+cache 4869r/4549w out=212 | ETA: the weekly limit stops the run first
+[62/200] #401 dataset2_lightAqua_playgroundSlide/image_20260918_134659_908253_000641: ok (6.8s) in=2+cache 4869r/4548w out=269 | ETA: the weekly limit stops the run first
+[63/200] #403 dataset2_lightAqua_playgroundSlide/image_20260918_134716_006724_000647: ok (7.8s) in=2+cache 4869r/4552w out=327 | ETA: the weekly limit stops the run first
+[64/200] #406 dataset2_lightAqua_playgroundSlide/image_20260918_134724_009386_000650: ok (8.2s) in=2+cache 4869r/4547w out=503 | ETA: the weekly limit stops the run first
+[65/200] #432 dataset2_lightAqua_playgroundSlide/image_20260918_135303_217080_000783: ok (7.3s) in=2+cache 4869r/4551w out=328 | ETA: the weekly limit stops the run first
+[66/200] #434 dataset2_lightAqua_playgroundSlide/image_20260918_135344_818004_000799: ok (6.7s) in=2+cache 4869r/4553w out=385 | ETA: the weekly limit stops the run first
+[67/200] #439 dataset2_lightAqua_playgroundSlide/image_20260918_135423_216837_000814: ok (6.9s) in=2+cache 4869r/4552w out=210 | ETA: the weekly limit stops the run first
+[68/200] #441 dataset2_lightAqua_playgroundSlide/image_20260918_135440_718521_000821: ok (7.7s) in=2+cache 4869r/4552w out=327 | ETA: the weekly limit stops the run first
+[69/200] #451 dataset2_lightAqua_playgroundSlide/image_20260918_135719_921778_000883: ok (7.4s) in=2+cache 4869r/4551w out=271 | ETA: the weekly limit stops the run first
+[70/200] #452 dataset2_lightAqua_playgroundSlide/image_20260918_135727_422414_000886: ok (6.8s) in=2+cache 4869r/4549w out=152 | ETA: the weekly limit stops the run first
+[71/200] #456 dataset2_lightAqua_playgroundSlide/image_20260918_135830_827251_000911: ok (7.0s) in=2+cache 4869r/4545w out=325 | ETA: the weekly limit stops the run first
+[72/200] #457 dataset2_lightAqua_playgroundSlide/image_20260918_135838_323881_000914: ok (7.0s) in=2+cache 4869r/4549w out=209 | ETA: the weekly limit stops the run first
+[73/200] #469 dataset2_lightAqua_playgroundSlide/image_20260918_140202_635608_000995: ok (6.9s) in=2+cache 4869r/4550w out=270 | ETA: the weekly limit stops the run first
+[74/200] #471 dataset2_lightAqua_playgroundSlide/image_20260918_140217_728549_001001: ok (6.5s) in=2+cache 4869r/4548w out=212 | ETA: the weekly limit stops the run first
+[75/200] #472 dataset2_lightAqua_playgroundSlide/image_20260918_140240_630355_001010: ok (7.1s) in=2+cache 4869r/4544w out=313 | ETA ~Wed 23:12 (3h 33m left)
+[76/200] #479 dataset2_lightAqua_playgroundSlide/image_20260918_140427_331428_001052: ok (9.8s) in=2+cache 4869r/4551w out=888 | ETA ~Wed 23:12 (3h 32m left)
+[77/200] #489 dataset2_lightAqua_playgroundSlide/image_20260918_140650_634846_001109: ok (7.8s) in=2+cache 4869r/4551w out=623 | ETA ~Wed 23:12 (3h 32m left)
+[78/200] #491 dataset2_lightAqua_playgroundSlide/image_20260918_140704_036519_001114: ok (6.9s) in=2+cache 4869r/4549w out=328 | ETA ~Wed 23:12 (3h 32m left)
+[79/200] #494 dataset2_lightAqua_playgroundSlide/image_20260918_140734_436186_001126: ok (6.8s) in=2+cache 4869r/4553w out=329 | ETA ~Wed 23:12 (3h 32m left)
+[80/200] #497 dataset2_lightAqua_playgroundSlide/image_20260918_140750_237084_001132: ok (11.1s) in=2+cache 4869r/4554w out=460 | ETA ~Wed 23:12 (3h 32m left)
+[81/200] #500 dataset3_darkTan_rockPanel/image_20260918_141123_414448_000007: ok (20.8s) in=2+cache 0r/26083w out=146 | ETA ~Wed 23:12 (3h 32m left)
+[82/200] #504 dataset3_darkTan_rockPanel/image_20260918_141214_314349_000027: ok (17.8s) in=2+cache 0r/26075w out=217 | ETA ~Wed 23:12 (3h 32m left)
+[83/200] #513 dataset3_darkTan_rockPanel/image_20260918_141341_916531_000062: ok (11.7s) in=2+cache 0r/26076w out=278 | ETA ~Wed 23:12 (3h 32m left)
+[84/200] #516 dataset3_darkTan_rockPanel/image_20260918_141406_917368_000072: ok (8.4s) in=2+cache 21528r/4548w out=340 | ETA ~Wed 23:12 (3h 32m left)
+[85/200] #548 dataset3_darkTan_rockPanel/image_20260918_142210_625399_000264: ok (7.0s) in=2+cache 21528r/4549w out=203 | ETA ~Wed 23:12 (3h 32m left)
+[86/200] #534 dataset3_darkTan_rockPanel/image_20260918_141853_023045_000186: ok (8.7s) in=2+cache 21528r/4554w out=440 | ETA ~Wed 23:12 (3h 32m left)
+[87/200] #552 dataset3_darkTan_rockPanel/image_20260918_142258_229009_000283: ok (7.7s) in=2+cache 21528r/4548w out=338 | ETA ~Wed 23:12 (3h 32m left)
+[88/200] #562 dataset3_darkTan_rockPanel/image_20260918_142532_033475_000344: ok (7.3s) in=2+cache 21528r/4548w out=146 | ETA ~Wed 23:12 (3h 31m left)
+[89/200] #551 dataset3_darkTan_rockPanel/image_20260918_142255_727596_000282: ok (9.0s) in=2+cache 21528r/4554w out=339 | ETA ~Wed 23:12 (3h 31m left)
+[90/200] #563 dataset3_darkTan_rockPanel/image_20260918_142534_533313_000345: ok (8.4s) in=2+cache 21528r/4552w out=278 | ETA ~Wed 23:12 (3h 31m left)
+[91/200] #564 dataset3_darkTan_rockPanel/image_20260918_142539_533263_000347: ok (8.3s) in=2+cache 21528r/4551w out=278 | ETA ~Wed 23:12 (3h 31m left)
+[92/200] #566 dataset3_darkTan_rockPanel/image_20260918_142552_033797_000352: ok (8.0s) in=2+cache 21528r/4551w out=215 | ETA ~Wed 23:12 (3h 31m left)
+[93/200] #574 dataset3_darkTan_rockPanel/image_20260918_142756_135907_000401: ok (8.0s) in=2+cache 21528r/4548w out=277 | ETA ~Wed 23:12 (3h 31m left)
+[94/200] #584 dataset3_darkTan_rockPanel/image_20260918_142916_738620_000433: ok (8.2s) in=2+cache 21528r/4550w out=258 | ETA ~Wed 23:11 (3h 31m left)
+[95/200] #589 dataset3_darkTan_rockPanel/image_20260918_143040_339654_000466: ok (8.5s) in=2+cache 21528r/4541w out=155 | ETA ~Wed 23:11 (3h 31m left)
+[96/200] #599 dataset3_darkTan_rockPanel/image_20260918_143225_843512_000508: ok (7.1s) in=2+cache 21528r/4545w out=96 | ETA ~Wed 23:11 (3h 31m left)
+[97/200] #592 dataset3_darkTan_rockPanel/image_20260918_143107_841983_000477: ok (7.9s) in=2+cache 21528r/4548w out=313 | ETA ~Wed 23:12 (3h 31m left)
+[98/200] #600 dataset3_darkTan_rockPanel/image_20260918_143238_343237_000513: ok (7.4s) in=2+cache 21528r/4547w out=256 | ETA ~Wed 23:12 (3h 31m left)
+[99/200] #607 dataset3_darkTan_rockPanel/image_20260918_143348_445475_000541: ok (8.2s) in=2+cache 21528r/4550w out=215 | ETA ~Wed 23:11 (3h 31m left)
+[100/200] #608 dataset3_darkTan_rockPanel/image_20260918_143413_445094_000551: ok (8.8s) in=2+cache 21528r/4548w out=337 | ETA ~Wed 23:11 (3h 31m left)
+[101/200] #611 dataset3_darkTan_rockPanel/image_20260918_143421_646453_000554: ok (8.2s) in=2+cache 21528r/4551w out=257 | ETA ~Wed 23:11 (3h 31m left)
+[102/200] #621 dataset3_darkTan_rockPanel/image_20260918_143547_046967_000588: ok (6.5s) in=2+cache 21528r/4547w out=215 | ETA ~Wed 23:11 (3h 30m left)
+[103/200] #627 dataset3_darkTan_rockPanel/image_20260918_143715_349949_000623: ok (7.0s) in=2+cache 21528r/4552w out=277 | ETA ~Wed 23:11 (3h 30m left)
+[104/200] #626 dataset3_darkTan_rockPanel/image_20260918_143710_349466_000621: ok (7.0s) in=2+cache 21528r/4548w out=147 | ETA ~Wed 23:11 (3h 30m left)
+[105/200] #638 dataset3_darkTan_rockPanel/image_20260918_143946_153692_000683: ok (8.0s) in=2+cache 21528r/4551w out=279 | ETA ~Wed 23:11 (3h 30m left)
+[106/200] #643 dataset3_darkTan_rockPanel/image_20260918_144111_755730_000717: ok (7.6s) in=2+cache 21528r/4555w out=340 | ETA ~Wed 23:11 (3h 30m left)
+[107/200] #642 dataset3_darkTan_rockPanel/image_20260918_144106_755961_000715: ok (7.8s) in=2+cache 21528r/4551w out=217 | ETA ~Wed 23:11 (3h 30m left)
+[108/200] #644 dataset3_darkTan_rockPanel/image_20260918_144136_755731_000727: ok (8.5s) in=2+cache 21528r/4552w out=338 | ETA ~Wed 23:11 (3h 30m left)
+[109/200] #651 dataset3_darkTan_rockPanel/image_20260918_144313_358258_000765: ok (8.3s) in=2+cache 21528r/4541w out=259 | ETA ~Wed 23:11 (3h 30m left)
+[110/200] #652 dataset3_darkTan_rockPanel/image_20260918_144333_360301_000773: ok (8.9s) in=2+cache 21528r/4546w out=333 | ETA ~Wed 23:11 (3h 30m left)
+[autolimit] 5h 65% (resets 23:10), 0.09%/test; 7d 56% (resets Mon 09 Nov 00:00), 0.02%/test -> room for ~166 more tests (keeping 20% of each window free)
+[111/200] #691 dataset3_darkTan_rockPanel/image_20260918_145052_270247_000947: ok (7.9s) in=2+cache 21528r/4552w out=276 | ETA ~Wed 19:45 (4m 07s left)
+[112/200] #666 dataset3_darkTan_rockPanel/image_20260918_144538_562319_000823: ok (8.2s) in=2+cache 21528r/4549w out=256 | ETA ~Wed 19:45 (4m 04s left)
+[113/200] #677 dataset3_darkTan_rockPanel/image_20260918_144841_267634_000895: ok (8.2s) in=2+cache 21528r/4549w out=259 | ETA ~Wed 19:45 (4m 01s left)
+[114/200] #693 dataset3_darkTan_rockPanel/image_20260918_145120_271328_000958: ok (7.4s) in=2+cache 21528r/4553w out=95 | ETA ~Wed 19:45 (3m 58s left)
+[115/200] #703 dataset3_darkTan_rockPanel/image_20260918_145404_175318_001023: ok (8.2s) in=2+cache 21528r/4556w out=335 | ETA ~Wed 19:45 (3m 56s left)
+[116/200] #713 dataset3_darkTan_rockPanel/image_20260918_145619_878749_001077: ok (8.7s) in=2+cache 21528r/4550w out=309 | ETA ~Wed 19:45 (3m 53s left)
+[117/200] #716 dataset3_darkTan_rockPanel/image_20260918_145633_180046_001082: ok (8.3s) in=2+cache 21528r/4552w out=392 | ETA ~Wed 19:45 (3m 50s left)
+[118/200] #719 dataset3_darkTan_rockPanel/image_20260918_145728_380227_001104: ok (7.4s) in=2+cache 21528r/4549w out=272 | ETA ~Wed 19:45 (3m 47s left)
+[119/200] #717 dataset3_darkTan_rockPanel/image_20260918_145645_680097_001087: ok (8.0s) in=2+cache 21528r/4546w out=201 | ETA ~Wed 19:45 (3m 44s left)
+[120/200] #720 dataset3_darkTan_rockPanel/image_20260918_145743_580711_001110: ok (7.2s) in=2+cache 21528r/4545w out=258 | ETA ~Wed 19:45 (3m 41s left)
+[121/200] #740 dataset4_darkGray_rockPanel/image_20260921_091147_488117_000059: ok (15.8s) in=2+cache 0r/17547w out=254 | ETA ~Wed 19:45 (3m 40s left)
+[122/200] #755 dataset4_darkGray_rockPanel/image_20260921_091433_691375_000124: ok (9.8s) in=2+cache 12993r/4551w out=273 | ETA ~Wed 19:45 (3m 38s left)
+[123/200] #737 dataset4_darkGray_rockPanel/image_20260921_091051_386168_000037: ok (16.4s) in=2+cache 0r/17541w out=198 | ETA ~Wed 19:45 (3m 37s left)
+[124/200] #781 dataset4_darkGray_rockPanel/image_20260921_092021_400756_000260: ok (6.9s) in=2+cache 12993r/4550w out=214 | ETA ~Wed 19:45 (3m 33s left)
+[125/200] #786 dataset4_darkGray_rockPanel/image_20260921_092054_801977_000273: ok (6.9s) in=2+cache 12993r/4545w out=199 | ETA ~Wed 19:45 (3m 30s left)
+[126/200] #785 dataset4_darkGray_rockPanel/image_20260921_092042_001825_000268: ok (7.4s) in=2+cache 12993r/4547w out=154 | ETA ~Wed 19:45 (3m 27s left)
+[127/200] #792 dataset4_darkGray_rockPanel/image_20260921_092226_104469_000309: ok (6.7s) in=2+cache 12993r/4552w out=199 | ETA ~Wed 19:45 (3m 24s left)
+[128/200] #787 dataset4_darkGray_rockPanel/image_20260921_092059_802411_000275: ok (7.4s) in=2+cache 12993r/4551w out=214 | ETA ~Wed 19:45 (3m 21s left)
+[129/200] #795 dataset4_darkGray_rockPanel/image_20260921_092352_706867_000343: ok (7.5s) in=2+cache 12993r/4545w out=145 | ETA ~Wed 19:45 (3m 18s left)
+[130/200] #800 dataset4_darkGray_rockPanel/image_20260921_092521_209598_000378: ok (6.9s) in=2+cache 12993r/4548w out=155 | ETA ~Wed 19:45 (3m 15s left)
+[131/200] #811 dataset4_darkGray_rockPanel/image_20260921_092812_413253_000445: ok (7.1s) in=2+cache 12993r/4548w out=275 | ETA ~Wed 19:45 (3m 12s left)
+[132/200] #814 dataset4_darkGray_rockPanel/image_20260921_092944_517031_000481: ok (6.9s) in=2+cache 12993r/4549w out=153 | ETA ~Wed 19:45 (3m 09s left)
+[133/200] #848 dataset4_darkGray_rockPanel/image_20260921_093630_527904_000640: ok (7.0s) in=2+cache 12993r/4551w out=154 | ETA ~Wed 19:45 (3m 06s left)
+[134/200] #849 dataset4_darkGray_rockPanel/image_20260921_093633_127997_000641: ok (7.2s) in=2+cache 12993r/4552w out=215 | ETA ~Wed 19:45 (3m 03s left)
+[135/200] #862 dataset4_darkGray_rockPanel/image_20260921_093854_231101_000697: ok (7.3s) in=2+cache 12993r/4548w out=273 | ETA ~Wed 19:45 (3m 00s left)
+[136/200] #865 dataset4_darkGray_rockPanel/image_20260921_093951_832640_000720: ok (7.0s) in=2+cache 12993r/4547w out=213 | ETA ~Wed 19:45 (2m 57s left)
+[137/200] #870 dataset4_darkGray_rockPanel/image_20260921_094054_834527_000745: ok (7.1s) in=2+cache 12993r/4554w out=144 | ETA ~Wed 19:45 (2m 54s left)
+[138/200] #878 dataset4_darkGray_rockPanel/image_20260921_094236_737128_000785: ok (7.4s) in=2+cache 12993r/4547w out=200 | ETA ~Wed 19:45 (2m 51s left)
+[139/200] #885 dataset4_darkGray_rockPanel/image_20260921_094414_940164_000824: ok (7.1s) in=2+cache 12993r/4547w out=144 | ETA ~Wed 19:45 (2m 48s left)
+[140/200] #891 dataset4_darkGray_rockPanel/image_20260921_094500_741448_000842: ok (7.5s) in=2+cache 12993r/4547w out=150 | ETA ~Wed 19:45 (2m 46s left)
+[141/200] #894 dataset4_darkGray_rockPanel/image_20260921_094533_442243_000855: ok (7.1s) in=2+cache 12993r/4549w out=198 | ETA ~Wed 19:45 (2m 43s left)
+[142/200] #896 dataset4_darkGray_rockPanel/image_20260921_094606_342840_000868: ok (7.2s) in=2+cache 12993r/4546w out=144 | ETA ~Wed 19:45 (2m 40s left)
+[143/200] #898 dataset4_darkGray_rockPanel/image_20260921_094613_943142_000871: ok (7.3s) in=2+cache 12993r/4546w out=153 | ETA ~Wed 19:45 (2m 37s left)
+[144/200] #899 dataset4_darkGray_rockPanel/image_20260921_094626_643639_000876: ok (7.5s) in=2+cache 12993r/4552w out=214 | ETA ~Wed 19:45 (2m 34s left)
+[145/200] #900 dataset4_darkGray_rockPanel/image_20260921_094629_243651_000877: ok (7.4s) in=2+cache 12993r/4551w out=154 | ETA ~Wed 19:45 (2m 31s left)
+[146/200] #901 dataset4_darkGray_rockPanel/image_20260921_094647_042828_000884: ok (7.7s) in=2+cache 12993r/4549w out=215 | ETA ~Wed 19:45 (2m 28s left)
+[147/200] #905 dataset4_darkGray_rockPanel/image_20260921_094800_245965_000913: ok (7.1s) in=2+cache 12993r/4544w out=154 | ETA ~Wed 19:45 (2m 25s left)
+[148/200] #914 dataset4_darkGray_rockPanel/image_20260921_095055_050793_000982: ok (6.2s) in=2+cache 12993r/4547w out=213 | ETA ~Wed 19:45 (2m 22s left)
+[149/200] #920 dataset4_darkGray_rockPanel/image_20260921_095132_652085_000997: ok (6.4s) in=2+cache 12993r/4554w out=200 | ETA ~Wed 19:45 (2m 20s left)
+[150/200] #922 dataset4_darkGray_rockPanel/image_20260921_095158_153422_001007: ok (6.3s) in=2+cache 12993r/4551w out=213 | ETA ~Wed 19:45 (2m 17s left)
+[151/200] #932 dataset4_darkGray_rockPanel/image_20260921_095347_755790_001050: ok (7.7s) in=2+cache 12993r/4552w out=254 | ETA ~Wed 19:45 (2m 14s left)
+[152/200] #944 dataset4_darkGray_rockPanel/image_20260921_095524_657995_001088: ok (7.6s) in=2+cache 12993r/4551w out=151 | ETA ~Wed 19:45 (2m 11s left)
+[153/200] #948 dataset4_darkGray_rockPanel/image_20260921_095549_858111_001098: ok (7.9s) in=2+cache 12993r/4548w out=253 | ETA ~Wed 19:45 (2m 08s left)
+[154/200] #956 dataset4_darkGray_rockPanel/image_20260921_095700_760342_001126: ok (7.4s) in=2+cache 12993r/4552w out=213 | ETA ~Wed 19:45 (2m 05s left)
+[155/200] #954 dataset4_darkGray_rockPanel/image_20260921_095637_859573_001117: ok (9.2s) in=2+cache 12993r/4551w out=675 | ETA ~Wed 19:45 (2m 03s left)
+[156/200] #963 dataset4_darkGray_rockPanel/image_20260921_095849_863202_001169: ok (8.1s) in=2+cache 12993r/4546w out=273 | ETA ~Wed 19:45 (2m 00s left)
+[157/200] #976 dataset4_darkGray_rockPanel/image_20260921_100026_165921_001207: ok (7.4s) in=2+cache 12993r/4547w out=213 | ETA ~Wed 19:45 (1m 57s left)
+[158/200] #972 dataset4_darkGray_rockPanel/image_20260921_095958_065387_001196: ok (8.2s) in=2+cache 12993r/4552w out=196 | ETA ~Wed 19:45 (1m 55s left)
+[159/200] #977 dataset4_darkGray_rockPanel/image_20260921_100031_266025_001209: ok (7.3s) in=2+cache 12993r/4545w out=211 | ETA ~Wed 19:45 (1m 52s left)
+[160/200] #983 dataset4_darkGray_rockPanel/image_20260921_100243_069084_001261: ok (6.7s) in=2+cache 12993r/4548w out=35 | ETA ~Wed 19:45 (1m 49s left)
+[161/200] #998 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101146_241593_000097: ok (16.2s) in=2+cache 0r/17993w out=223 | ETA ~Wed 19:45 (1m 47s left)
+[162/200] #1002 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101217_343742_000109: ok (11.1s) in=2+cache 0r/17986w out=473 | ETA ~Wed 19:45 (1m 44s left)
+[163/200] #993 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101015_940094_000062: ok (17.1s) in=2+cache 0r/17988w out=296 | ETA ~Wed 19:45 (1m 42s left)
+[164/200] #1015 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101536_648669_000186: ok (7.1s) in=2+cache 13380r/4611w out=262 | ETA ~Wed 19:45 (1m 39s left)
+[165/200] #1021 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101628_449979_000206: ok (7.2s) in=2+cache 13380r/4611w out=233 | ETA ~Wed 19:45 (1m 37s left)
+[166/200] #1018 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101552_248843_000192: ok (8.0s) in=2+cache 13380r/4609w out=215 | ETA ~Wed 19:45 (1m 34s left)
+[167/200] #1027 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101717_551414_000225: ok (7.5s) in=2+cache 13380r/4606w out=222 | ETA ~Wed 19:45 (1m 31s left)
+[168/200] #1028 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101727_951295_000229: ok (7.1s) in=2+cache 13380r/4607w out=215 | ETA ~Wed 19:45 (1m 28s left)
+[169/200] #1029 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101735_651656_000232: ok (7.5s) in=2+cache 13380r/4609w out=347 | ETA ~Wed 19:45 (1m 25s left)
+[170/200] #1031 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101758_951564_000241: ok (7.9s) in=2+cache 13380r/4612w out=386 | ETA ~Wed 19:45 (1m 23s left)
+[171/200] #1039 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101903_554106_000266: ok (7.9s) in=2+cache 13380r/4609w out=213 | ETA ~Wed 19:45 (1m 20s left)
+[172/200] #1042 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101919_053764_000272: ok (7.7s) in=2+cache 13380r/4614w out=281 | ETA ~Wed 19:45 (1m 17s left)
+[173/200] #1045 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101952_755348_000285: ok (7.5s) in=2+cache 13380r/4613w out=214 | ETA ~Wed 19:45 (1m 14s left)
+[174/200] #1046 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101955_355433_000286: ok (7.3s) in=2+cache 13380r/4610w out=225 | ETA ~Wed 19:45 (1m 11s left)
+[175/200] #1049 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102024_056048_000297: ok (8.8s) in=2+cache 13380r/4618w out=668 | ETA ~Wed 19:45 (1m 09s left)
+[176/200] #1051 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102042_156611_000304: ok (6.6s) in=2+cache 13380r/4615w out=297 | ETA ~Wed 19:45 (1m 06s left)
+[177/200] #1056 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102142_156930_000327: ok (7.3s) in=2+cache 13380r/4606w out=281 | ETA ~Wed 19:45 (1m 03s left)
+[178/200] #1058 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102247_060913_000352: ok (6.9s) in=2+cache 13380r/4609w out=290 | ETA ~Wed 19:45 (1m 00s left)
+[179/200] #1067 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102548_165251_000422: ok (6.0s) in=2+cache 13380r/4606w out=214 | ETA ~Wed 19:45 (0m 57s left)
+[180/200] #1073 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102653_166354_000447: ok (6.8s) in=2+cache 13380r/4609w out=280 | ETA ~Wed 19:45 (0m 55s left)
+[181/200] #1078 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102734_968292_000463: ok (7.8s) in=2+cache 13380r/4609w out=208 | ETA ~Wed 19:45 (0m 52s left)
+[182/200] #1082 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102855_269110_000494: ok (7.4s) in=2+cache 13380r/4607w out=214 | ETA ~Wed 19:45 (0m 49s left)
+[183/200] #1099 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103130_473858_000554: ok (8.1s) in=2+cache 13380r/4610w out=292 | ETA ~Wed 19:45 (0m 46s left)
+[184/200] #1107 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103324_177630_000598: ok (7.4s) in=2+cache 13380r/4613w out=224 | ETA ~Wed 19:45 (0m 44s left)
+[185/200] #1123 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103644_282387_000675: ok (6.6s) in=2+cache 13380r/4614w out=222 | ETA ~Wed 19:45 (0m 41s left)
+[186/200] #1127 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103743_984713_000698: ok (7.6s) in=2+cache 13380r/4609w out=272 | ETA ~Wed 19:45 (0m 38s left)
+[187/200] #1131 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103940_588300_000743: ok (7.5s) in=2+cache 13380r/4616w out=300 | ETA ~Wed 19:45 (0m 35s left)
+[188/200] #1132 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103951_088032_000747: ok (8.5s) in=2+cache 13380r/4608w out=384 | ETA ~Wed 19:45 (0m 33s left)
+[189/200] #1138 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104108_890668_000777: ok (8.1s) in=2+cache 13380r/4603w out=554 | ETA ~Wed 19:45 (0m 30s left)
+[190/200] #1146 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104313_993618_000825: ok (6.6s) in=2+cache 13380r/4612w out=214 | ETA ~Wed 19:45 (0m 27s left)
+[191/200] #1148 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104326_993611_000830: ok (7.3s) in=2+cache 13380r/4609w out=279 | ETA ~Wed 19:45 (0m 24s left)
+[192/200] #1154 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104426_395505_000853: ok (8.1s) in=2+cache 13380r/4615w out=280 | ETA ~Wed 19:45 (0m 22s left)
+[193/200] #1156 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104441_895786_000859: ok (9.9s) in=2+cache 13380r/4614w out=692 | ETA ~Wed 19:45 (0m 19s left)
+[194/200] #1163 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104630_998488_000901: ok (6.6s) in=2+cache 13380r/4607w out=157 | ETA ~Wed 19:45 (0m 16s left)
+[195/200] #1168 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104827_801883_000946: ok (6.9s) in=2+cache 13380r/4617w out=223 | ETA ~Wed 19:45 (0m 14s left)
+[196/200] #1194 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105424_411627_001084: ok (7.8s) in=2+cache 13380r/4612w out=216 | ETA ~Wed 19:45 (0m 11s left)
+[197/200] #1196 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105442_512907_001091: ok (10.5s) in=2+cache 13380r/4613w out=970 | ETA ~Wed 19:45 (0m 08s left)
+[198/200] #1206 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105552_615255_001118: ok (7.9s) in=2+cache 13380r/4610w out=356 | ETA ~Wed 19:45 (0m 05s left)
+[199/200] #1208 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105610_715649_001125: ok (7.4s) in=2+cache 13380r/4608w out=344 | ETA ~Wed 19:45 (0m 03s left)
+[200/200] #1209 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105628_914750_001132: ok (7.4s) in=2+cache 13380r/4606w out=314
+[autolimit] 5h 73% (resets 23:10), 0.09%/test; 7d 57% (resets Mon 09 Nov 00:00), 0.02%/test -> room for ~78 more tests (keeping 20% of each window free)
+done: {'ok': 200}, cost $0.3143
+
+E:\Dataset\output\websiteAPI\h_bbox_v0_holdH
+samples: 200  statuses: {'ok': 200}
+parse success: 200/200 finished (100.0%)
+objects: 777, boxes outside frame: 1
+tokens: input_tokens=400, cache_creation_input_tokens=1062778, cache_read_input_tokens=2160390, output_tokens=71828
+(cli backend: cost is the API list-price equivalent reported by claude -p, not billed)
+cost: $0.3143 total, $0.0016/sample -> ~$1.91 for 1215 samples at this rate

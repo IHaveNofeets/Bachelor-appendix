@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>masterCompare</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<aside id="side">
+  <h1>masterCompare</h1>
+  <div class="row"><label class="inl">Your name <input id="userName" maxlength="40" placeholder="logged with ground-truth edits" style="width:150px"></label></div>
+  <div class="row"><button id="refresh">⟳ Refresh</button><span id="status" class="muted"></span></div>
+  <div id="warn"></div>
+  <section class="box">
+    <h3>Scoring</h3>
+    <label>IoU <b id="iouV">0.50</b> <span class="help" data-help="iou">?</span><input id="iou" type="range" min="0" max="0.95" step="0.05" value="0.5"></label>
+    <label><input id="autoConf" type="checkbox" checked> auto confidence <span class="help" data-help="autoConf">?</span></label>
+    <label id="confRow">Confidence <b id="confV">0.25</b> <span class="help" data-help="conf">?</span><input id="conf" type="range" min="0.01" max="0.99" step="0.01" value="0.25"></label>
+    <label><input id="agn" type="checkbox"> class-agnostic <span class="help" data-help="agnostic">?</span></label>
+    <label><input id="o2o" type="checkbox" checked> one to one <span class="help" data-help="o2o">?</span></label>
+    <label><input id="same" type="checkbox"> same images only <span class="help" data-help="same">?</span></label>
+    <label><input id="crop" type="checkbox"> crop area only <span class="help" data-help="crop">?</span></label>
+    <label class="inl">Image no. <input id="imgFrom" list="imgWords" placeholder="start" style="width:62px"> to <input id="imgTo" list="imgWords" placeholder="end" style="width:62px"><datalist id="imgWords"><option value="start"><option value="other"><option value="end"></datalist> <span class="help" data-help="imgrange">?</span></label>
+  </section>
+  <section class="box"><h3>Datasets <span class="help" data-help="datasets">?</span></h3><div id="dsList"></div></section>
+  <section class="box">
+    <h3>Result folders</h3>
+    <div id="roots"></div>
+    <div id="addRoot"><select id="newSrc"></select><input id="newPath" placeholder="folder, e.g. D:/otherResults">
+      <button id="addBtn">+ Add folder</button><span class="muted" id="addMsg"></span></div>
+    <div class="muted">Same format as an existing source = just add its folder. A new format needs a plugin in sources/ (see README).</div>
+  </section>
+  <section class="box grow">
+    <h3>Runs <span class="muted" id="selCount"></span></h3>
+    <input id="filter" placeholder="filter runs…">
+    <div class="row small"><button id="selNone">none</button><button id="selVis">all visible</button></div>
+    <div id="runs"></div>
+  </section>
+</aside>
+<main>
+  <nav>
+    <button class="tab on" data-tab="lb">Leaderboard</button><button class="tab" data-tab="ch">Charts</button>
+    <button class="tab" data-tab="lt">Letters</button><button class="tab" data-tab="im">Images</button>
+    <span id="note" class="muted"></span>
+    <span class="grow"></span>
+    <label class="inl">Subset <select id="subset">
+      <option value="all">All</option><option value="pure">Pure</option><option value="notcut">Not cut</option><option value="partial">Partial</option>
+      <option value="covered">Covered</option><option value="side">Side by side</option></select>
+      <span class="help" data-help="subset">?</span></label>
+    <details id="exp"><summary>⬇ Export CSV</summary>
+      <div class="menu">
+        <div class="muted">Settings are repeated in every row <span class="help" data-help="export">?</span></div>
+        <button data-exp="table">Leaderboard table (as shown, all columns)</button>
+        <button data-exp="stats">Stats (models × datasets × subsets)</button>
+        <button data-exp="perclass">Per class (wide: subsets × datasets)</button>
+        <button data-exp="curves">Curves (P/R/F1 vs confidence)</button>
+        <button data-exp="graph">Over the test run (every image: running P/R/F1/TP/FP/FN/AP/class reg.)</button>
+        <button data-exp="boxplot">Box plot (time, F1, precision, recall per image)</button>
+        <button data-exp="histogram">Histogram (time, F1, precision, recall per image)</button>
+        <button data-exp="images">Per image (TP/FP/FN, time, class reg.)</button>
+        <button data-exp="letters_summary">Letters – summary</button>
+        <button data-exp="letters_perletter">Letters – per letter</button>
+        <button data-exp="letters_confusion">Letters – confusions (list)</button>
+        <button data-exp="letters_matrix">Letters – confusion matrix</button>
+      </div></details>
+  </nav>
+  <div id="lb" class="pane">
+    <div class="row"><label class="inl">Metric <select id="metric">
+      <option value="f1">F1</option><option value="p">Precision</option><option value="r">Recall</option>
+      <option value="ap">AP</option><option value="ms">Time / image</option><option value="cost_per_img">Cost / image</option><option value="f1_per_cost">F1 / cost</option><option value="p_per_cost">Precision / cost</option><option value="r_per_cost">Recall / cost</option><option value="f1_per_cost_img">F1 / cost / img</option><option value="p_per_cost_img">Precision / cost / img</option><option value="r_per_cost_img">Recall / cost / img</option><option value="time_per_cost">Time / cost</option><option value="time_per_cost_img">Time / cost / img</option></select></label>
+      <details id="viewBox" class="dd"><summary id="viewSum">View: overall</summary><div class="menu" id="viewList"></div></details>
+      <details id="colsBox" class="dd"><summary>Columns</summary><div class="menu" id="colsList"></div></details></div>
+    <div id="bars"></div>
+    <div id="tbl"></div>
+    <h4>Over the test run</h4>
+    <div class="row">
+      <label class="inl">Metric <select id="tlMetric"><option value="f1">F1</option><option value="p">Precision</option><option value="r">Recall</option><option value="ap">AP</option><option value="cls_ok">Class reg.</option><option value="tp">TP</option><option value="fp">FP</option><option value="fn">FN</option></select></label>
+      <label class="inl">Average over <select id="tlWin"><option value="0">all images so far (cumulative)</option><option value="25">last 25 images</option><option value="50">last 50 images</option><option value="100">last 100 images</option><option value="200">last 200 images</option></select></label>
+      <label class="inl"><input type="checkbox" id="tlRestart"> restart at each dataset</label>
+      <label class="inl"><input type="checkbox" id="tlWarm" checked> skip first images</label>
+      <details id="tlViewBox" class="dd"><summary id="tlViewSum">View: all datasets</summary><div class="menu" id="tlViewList"></div></details>
+      <span class="help" data-help="tl_chart">?</span>
+    </div>
+    <div id="tlChart"></div>
+  </div>
+  <div id="ch" class="pane" hidden>
+    <div class="row">
+      <label class="inl">Chart <select id="chType">
+        <option value="bars_pr">Precision / Recall / F1 per model</option>
+        <option value="bars_sub">Subsets compared (per model)</option>
+        <option value="bars_ds">Datasets compared (per model)</option>
+        <option value="scatter">Scatter: metric vs metric</option>
+        <option value="curve">Metric vs confidence</option>
+        <option value="pr">Precision–recall curve</option>
+        <option value="box">Box plot (per image)</option>
+        <option value="hist">Histogram (per image)</option></select>
+        <span class="help" id="chHelp" data-help="ch_bars_pr">?</span></label>
+      <label class="inl" id="chMetricBox">Metric <select id="chMetric">
+        <option value="f1">F1</option><option value="p">Precision</option><option value="r">Recall</option><option value="ap">AP</option><option value="ms">Time / image</option><option value="cost_per_img">Cost / image</option><option value="f1_per_cost">F1 / cost</option><option value="p_per_cost">Precision / cost</option><option value="r_per_cost">Recall / cost</option><option value="f1_per_cost_img">F1 / cost / img</option><option value="p_per_cost_img">Precision / cost / img</option><option value="r_per_cost_img">Recall / cost / img</option><option value="time_per_cost">Time / cost</option><option value="time_per_cost_img">Time / cost / img</option></select></label>
+      <label class="inl" id="chBxBox">Metric <select id="chBxM"><option value="f1">F1</option><option value="precision">Precision</option><option value="recall">Recall</option><option value="time_ms">Time / image (ms)</option></select></label>
+      <label class="inl" id="chBinBox">Bins <select id="chBins"><option>10</option><option selected>20</option><option>40</option><option>100</option><option value="1s">1 second (time)</option></select></label>
+      <label class="inl" id="chGrpBox">Data <select id="chGrp"><option value="ALL">all datasets</option></select></label>
+      <label class="inl" id="chXBox">X <select id="chX"></select></label>
+      <label class="inl" id="chYBox">Y <select id="chY"></select></label>
+    </div>
+    <div id="chBox"></div>
+  </div>
+  <div id="lt" class="pane" hidden>
+    <div class="row"><b>Letter recognition</b> <span class="help" data-help="l_overview">?</span><span class="muted" id="ltNote"></span></div>
+    <div id="ltSum"></div>
+    <div class="row" id="ltPickRow"><label class="inl">Details for <select id="ltPick"></select></label>
+      <label class="inl" id="ltSubBox">Subset <select id="ltSub"><option value="all">All</option><option value="pure">Pure</option><option value="notcut">Not cut</option><option value="partial">Partial</option><option value="covered">Covered</option></select></label></div>
+    <div id="ltDetail"></div>
+    <div id="ltCross"></div>
+  </div>
+  <div id="im" class="pane" hidden>
+    <div id="imList">
+      <div class="row small"><select id="imFilter">
+        <option value="all">all images</option><option value="dis">models disagree</option>
+        <option value="miss">any model misses</option><option value="fp">any model has FP</option></select>
+        <span id="imCount" class="muted"></span></div>
+      <div id="imItems"></div>
+    </div>
+    <div id="imView">
+      <div id="dlRow"><details id="dlBox" class="dd"><summary>⬇ Download image</summary><div class="menu" id="dlMenu"></div></details></div>
+      <div id="imBar"></div>
+      <div id="stage"><div id="tip" hidden></div><div id="gtEd" hidden></div><div id="inner"><img id="pic" draggable="false"><svg id="ov"></svg></div></div>
+      <div id="imInfo"></div>
+    </div>
+  </div>
+</main>
+<div id="pop" hidden></div>
+<script src="help.js"></script>
+<script src="app.js"></script>
+</body></html>

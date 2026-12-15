@@ -1,0 +1,79 @@
+# Default settings. Every key can be overridden by a CLI flag (python run.py run --help).
+
+# cli = Claude Code headless mode (`claude -p`), uses your Claude subscription login; no API key.
+#       Runs count against the subscription's usage limits; the run stops when a limit is hit.
+# api = Anthropic Messages API, needs ANTHROPIC_API_KEY (Claude Console, API billing).
+backend: cli
+# harness = the vlm harness (harness_path) calling requesty.ai, needs REQUESTY_API_KEY. Only requesty.ai is
+#       used, never the local models of the harness. Use Requesty model ids ("anthropic/claude-opus-5-5");
+#       a bare name gets the "anthropic/" prefix.
+harness_path: E:/vlm_harness/vlm
+requesty_base_url: https://router.requesty.ai/v1
+temperature: 0            # harness backend: sent with every request, as the harness does
+json_mode: false          # harness backend: response_format=json_object
+seed:                     # harness backend: optional
+extra_body:               # harness backend: passed through to requesty.ai; reasoning_effort is added from `effort`
+max_side: 1840            # harness backend: long edge of the image sent (JPEG q95, never upscaled); replaces max_long_edge etc.
+images_path: ""           # harness backend: test-image folder (<dataset>/<frame>/crop.png), e.g. ./images; "" = <dataset_root>/testImages
+claude_cmd: ""            # path to claude / claude.exe; empty = PATH, then ~/.local/bin/claude.exe
+
+model: claude-opus-5-5    # claude-opus-5-5 | claude-sonnet-5-5 | claude-haiku-5-5
+effort: medium            # none (harness only: no reasoning_effort sent) | low | medium | high | xhigh | max (thinking depth; recorded per sample)
+max_tokens: 64000         # output ceiling incl. thinking; requests are streamed so large values are fine
+test_name: ""             # output folder name; empty = <timestamp>_<model>
+
+dataset_root: E:/Dataset
+output_root: E:/Dataset/output/websiteAPI
+prompt_file: prompts/default.txt
+datasets: []              # empty = all datasets in testImages, else e.g. [dataset3_darkTan_rockPanel]
+
+use_crop: true            # send crop.png instead of org.png. <split>/<dataset>/crop_offsets.json ("OrgToCrop": x1/x2 =
+                          # pixels removed left/right, y1/y2 top/bottom) shifts the ref truth into the crop frame;
+                          # results are in the crop frame too (add x1/y1 for org.png coordinates)
+combine_classes: false     # true = class names + refs of all selected datasets are merged and used for every sample (--combine-classes)
+only_bbox: false          # true = the reference JSON has no polygons, only bboxes (--only-bbox)
+use_refs: true            # send refImages/<same dataset> (image + truth.json) before the test image
+ref_rename:               # object fields renamed in the ref truth JSON before it goes into the prompt,
+  uncompleted: partial    # so the examples use the same names as the schema in prompts/default.txt
+
+max_time_s: 600           # wall-clock limit for one request; past it the sample is recorded as timeout
+max_tests: 50             # max tests per run, or "all"
+start_index: 0            # global index into the sorted sample list
+start_at: ""              # or "<dataset>/<sampleId>" (overrides start_index)
+overwrite: false          # false = skip samples already finished (resume, see progress.jsonl)
+concurrency: 1            # parallel requests; raise only after rate-limit headroom is confirmed
+
+# cli backend only. Reads the 5h and weekly usage that every `claude -p` answer reports, measures the
+# usage per test (baseline after 5 tests, rate after 10, then re-measured at least every `recalc`
+# tests), runs only as many tests as fit while `safety` of each window stays free, and sleeps until the window resets.
+autolimit: false
+autolimit_safety: 0.1     # share of each usage window left unused (0.1 = stop planning at 90%)
+autolimit_recalc: 100     # re-measure at least every N tests
+autolimit_max_wait_h: 6   # a pause longer than this (e.g. the weekly window is full) stops the run instead
+
+# backend tools: the api backend with the tools of --tools-path (see README "Tools backend")
+cli_tools: ""            # cli backend: Claude Code tools the model may use ("WebSearch,Read", "default"); "" = none
+tools_path: ""            # a tools .json/.yaml file or a folder of them
+max_tool_rounds: 25       # most tool rounds per sample
+
+max_retries: 6           # retries on 429 / 5xx / connection / overloaded errors (exponential backoff)
+backoff_base_s: 5
+backoff_max_s: 120
+
+# Images are sent at full resolution when they fit the API limits (long edge, pixel count,
+# 5 MB per image). Oversized files are re-encoded losslessly (WebP), then as JPEG, and only
+# downscaled as a last resort; the scale factor is recorded and boxes are mapped back.
+max_long_edge: 2576
+max_pixels: 3750000
+jpeg_quality: 95
+
+# USD per 1M tokens, used for the cost columns. Check current prices before trusting totals.
+# cache_write = 5-minute cache write (1.25x input).
+prices:
+  claude-fable-5-2:   {input: 8.00, output: 40.00, cache_write: 10.00, cache_read: 0.20}
+  claude-fable-5.2:   {input: 8.00, output: 40.00, cache_write: 10.00, cache_read: 0.20}
+  anthropic/claude-fable-5.2:   {input: 8.00, output: 40.00, cache_write: 10.00, cache_read: 0.20}
+  claude-opus-5-5:   {input: 4.00, output: 20.00, cache_write: 5.00, cache_read: 0.20}
+  claude-sonnet-5-5: {input: 2.00, output: 10.00, cache_write: 2.50, cache_read: 0.20}
+  claude-haiku-5-5:  {input: 0.10, output: 0.50,  cache_write: 0.125, cache_read: 0.01}
+  openai/gpt-4.1:    {input: 2.00, output: 8.00, cache_write: 2.00, cache_read: 0.50}   # Requesty ids: use the full id

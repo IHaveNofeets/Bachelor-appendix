@@ -1,0 +1,42 @@
+{
+  "port": 8800,
+  "dataset_root": "/data",
+  "sources": {
+    "yoloe_sam3": {
+      "roots": [
+        "/data/outputFromServer/YOLOE",
+        "/data/outputFromServer/SAM3",
+        "/data/outputFromServer/YOLO26"
+      ]
+    },
+    "claude_api": {
+      "roots": [
+        "/data/output/websiteAPI"
+      ]
+    },
+    "local": {
+      "roots": [
+        "/data/outputFromServer/local"
+      ]
+    }
+  },
+  "local_cost": {
+    "gpu_watts": 450,
+    "price_per_kwh": 0.3,
+    "price_currency": "EUR",
+    "usd_per_unit": 1.08,
+    "cpu_watts": 65
+  },
+  "ground_truth": {
+    "label": "Ground truth (human labelling)",
+    "cost_per_image": 5.94,
+    "currency": "DKK",
+    "usd_per_unit": 0.1448,
+    "sec_per_image": 106.95,
+    "taking_sec_per_image": 8.29,
+    "classifying_sec_per_image": 98.66,
+    "taking_cost_per_image": 0.46,
+    "classifying_cost_per_image": 5.48,
+    "setup_cost": 14980
+  }
+}

@@ -1,0 +1,9 @@
+[project]
+name = "vlm-harness"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.40",
+    "pillow>=10.1",
+    "pyyaml>=6.0",
+]

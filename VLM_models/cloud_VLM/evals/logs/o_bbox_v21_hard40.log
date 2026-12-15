@@ -1,0 +1,63 @@
+40 samples selected, running 40 with claude-opus-5-5 -> E:\Dataset\output\websiteAPI\o_bbox_v21_hard40
+[1/40] #53 dataset1_lightAqua_2x4Brick/image_20260918_112824_188065_000264: ok (12.7s) in=2+cache 0r/9629w out=448 | ETA ~Thu 00:25 (2m 45s left)
+[2/40] #59 dataset1_lightAqua_2x4Brick/image_20260918_113049_080565_000321: ok (14.8s) in=2+cache 0r/9625w out=930 | ETA ~Thu 00:25 (2m 54s left)
+[3/40] #114 dataset1_lightAqua_2x4Brick/image_20260918_114131_054923_000575: ok (10.7s) in=2+cache 5104r/4529w out=821 | ETA ~Thu 00:25 (2m 37s left)
+[4/40] #160 dataset1_lightAqua_2x4Brick/image_20260918_115201_035557_000823: ok (13.9s) in=2+cache 5104r/4526w out=1241 | ETA ~Thu 00:25 (2m 36s left)
+[5/40] #35 dataset1_lightAqua_2x4Brick/image_20260918_112351_305657_000156: ok (30.4s) in=2+cache 0r/9624w out=2070 | ETA ~Thu 00:25 (3m 12s left)
+[autolimit] 5h 80% (resets 04:10); 7d 72% (resets Mon 09 Nov 00:00) -> calibrating
+[autolimit] 5h window is full - waiting until 04:11 (228 min). Ctrl+C stops; rerun the same command to resume.
+[autolimit] still waiting, 198 min left
+[autolimit] still waiting, 168 min left
+[autolimit] still waiting, 138 min left
+[autolimit] still waiting, 108 min left
+[autolimit] still waiting, 78 min left
+[autolimit] still waiting, 48 min left
+[autolimit] still waiting, 18 min left
+[autolimit] window reset - continuing.
+[6/40] #193 dataset1_lightAqua_2x4Brick/image_20260918_115948_326252_001008: ok (10.8s) in=2+cache 0r/9629w out=592 | ETA ~Thu 04:14 (2m 56s left)
+[7/40] #169 dataset1_lightAqua_2x4Brick/image_20260918_115408_633900_000873: ok (11.9s) in=2+cache 0r/9626w out=724 | ETA ~Thu 04:13 (2m 45s left)
+[8/40] #181 dataset1_lightAqua_2x4Brick/image_20260918_115657_029362_000940: ok (13.3s) in=2+cache 0r/9630w out=948 | ETA ~Thu 04:13 (2m 38s left)
+[9/40] #204 dataset1_lightAqua_2x4Brick/image_20260918_120058_523872_001036: ok (14.3s) in=2+cache 5104r/4525w out=1028 | ETA ~Thu 04:13 (2m 32s left)
+[10/40] #214 dataset1_lightAqua_2x4Brick/image_20260918_120230_421083_001072: ok (15.2s) in=2+cache 5104r/4522w out=1332 | ETA ~Thu 04:13 (2m 28s left)
+[autolimit] 5h 1% (resets 09:10); 7d 73% (resets Mon 09 Nov 00:00), 0.20%/test -> calibrating
+[11/40] #266 dataset1_lightAqua_2x4Brick/image_20260918_121324_516430_001331: ok (8.8s) in=2+cache 5104r/4526w out=463 | ETA ~Thu 04:13 (2m 18s left)
+[12/40] #251 dataset1_lightAqua_2x4Brick/image_20260918_120954_018886_001248: ok (11.5s) in=2+cache 5104r/4521w out=753 | ETA ~Thu 04:13 (2m 11s left)
+[13/40] #248 dataset1_lightAqua_2x4Brick/image_20260918_120906_319037_001229: ok (13.7s) in=2+cache 5104r/4524w out=1029 | ETA ~Thu 04:13 (2m 06s left)
+[14/40] #467 dataset2_lightAqua_playgroundSlide/image_20260918_140124_526018_000980: ok (10.1s) in=2+cache 0r/9496w out=515 | ETA ~Thu 04:13 (1m 59s left)
+[15/40] #440 dataset2_lightAqua_playgroundSlide/image_20260918_135428_218344_000816: ok (15.7s) in=2+cache 0r/9495w out=760 | ETA ~Thu 04:13 (1m 55s left)
+[autolimit] 5h 2% (resets 09:10), 0.20%/test; 7d 73% (resets Mon 09 Nov 00:00), 0.10%/test -> room for ~70 more tests (keeping 20% of each window free)
+[16/40] #490 dataset2_lightAqua_playgroundSlide/image_20260918_140656_533823_001111: ok (9.3s) in=2+cache 4972r/4524w out=420 | ETA ~Thu 04:13 (1m 49s left)
+[17/40] #487 dataset2_lightAqua_playgroundSlide/image_20260918_140630_635343_001101: ok (10.6s) in=2+cache 4972r/4527w out=589 | ETA ~Thu 04:13 (1m 43s left)
+[18/40] #676 dataset3_darkTan_rockPanel/image_20260918_144815_465861_000885: ok (14.4s) in=2+cache 0r/26151w out=512 | ETA ~Thu 04:13 (1m 39s left)
+[19/40] #697 dataset3_darkTan_rockPanel/image_20260918_145318_873722_001005: ok (14.8s) in=2+cache 0r/26156w out=670 | ETA ~Thu 04:13 (1m 35s left)
+[20/40] #655 dataset3_darkTan_rockPanel/image_20260918_144358_361078_000783: ok (26.6s) in=2+cache 0r/26161w out=816 | ETA ~Thu 04:13 (1m 35s left)
+[21/40] #712 dataset3_darkTan_rockPanel/image_20260918_145614_778134_001075: ok (10.0s) in=2+cache 21631r/4527w out=508 | ETA ~Thu 04:13 (1m 29s left)
+[22/40] #721 dataset3_darkTan_rockPanel/image_20260918_145746_080860_001111: ok (11.5s) in=2+cache 21631r/4525w out=577 | ETA ~Thu 04:13 (1m 23s left)
+[23/40] #718 dataset3_darkTan_rockPanel/image_20260918_145715_781164_001099: ok (14.2s) in=2+cache 21631r/4523w out=540 | ETA ~Thu 04:13 (1m 19s left)
+[24/40] #727 dataset3_darkTan_rockPanel/image_20260918_145904_983904_001142: ok (9.5s) in=2+cache 21631r/4524w out=451 | ETA ~Thu 04:13 (1m 13s left)
+[25/40] #889 dataset4_darkGray_rockPanel/image_20260921_094450_441170_000838: ok (16.5s) in=2+cache 0r/17627w out=272 | ETA ~Thu 04:13 (1m 09s left)
+[26/40] #938 dataset4_darkGray_rockPanel/image_20260921_095435_856663_001069: ok (12.6s) in=2+cache 0r/17620w out=439 | ETA ~Thu 04:13 (1m 04s left)
+[27/40] #904 dataset4_darkGray_rockPanel/image_20260921_094750_245762_000909: ok (16.8s) in=2+cache 0r/17617w out=470 | ETA ~Thu 04:13 (1m 00s left)
+[28/40] #1012 dataset5_multiColored_2x2Brick_wLetters/image_20260921_101515_747832_000178: ok (19.2s) in=2+cache 0r/18065w out=518 | ETA ~Thu 04:14 (0m 56s left)
+[29/40] #1069 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102629_865308_000438: ok (19.0s) in=2+cache 0r/18066w out=556 | ETA ~Thu 04:13 (0m 52s left)
+[30/40] #1075 dataset5_multiColored_2x2Brick_wLetters/image_20260921_102703_567358_000451: ok (18.7s) in=2+cache 0r/18070w out=654 | ETA ~Thu 04:13 (0m 48s left)
+[31/40] #1111 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103410_678936_000616: ok (11.0s) in=2+cache 13483r/4584w out=617 | ETA ~Thu 04:14 (0m 43s left)
+[32/40] #1119 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103602_781339_000659: ok (10.9s) in=2+cache 13483r/4586w out=539 | ETA ~Thu 04:13 (0m 38s left)
+[33/40] #1092 dataset5_multiColored_2x2Brick_wLetters/image_20260921_103043_873396_000536: ok (14.9s) in=2+cache 13483r/4585w out=1028 | ETA ~Thu 04:13 (0m 33s left)
+[34/40] #1167 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104814_801952_000941: ok (9.4s) in=2+cache 13483r/4587w out=406 | ETA ~Thu 04:13 (0m 28s left)
+[35/40] #1162 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104628_399179_000900: ok (13.4s) in=2+cache 13483r/4585w out=789 | ETA ~Thu 04:13 (0m 23s left)
+[36/40] #1149 dataset5_multiColored_2x2Brick_wLetters/image_20260921_104329_593570_000831: ok (14.6s) in=2+cache 13483r/4586w out=869 | ETA ~Thu 04:13 (0m 19s left)
+[37/40] #1183 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105204_907590_001030: ok (12.4s) in=2+cache 13483r/4586w out=706 | ETA ~Thu 04:13 (0m 14s left)
+[38/40] #1191 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105337_910804_001066: ok (11.6s) in=2+cache 13483r/4585w out=679 | ETA ~Thu 04:13 (0m 09s left)
+[39/40] #1189 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105309_509695_001055: ok (13.0s) in=2+cache 13483r/4587w out=727 | ETA ~Thu 04:13 (0m 05s left)
+[40/40] #1201 dataset5_multiColored_2x2Brick_wLetters/image_20260921_105505_812605_001100: ok (13.1s) in=2+cache 13483r/4586w out=681
+[autolimit] 5h 8% (resets 09:10), 0.23%/test; 7d 74% (resets Mon 09 Nov 00:00), 0.06%/test -> room for ~105 more tests (keeping 20% of each window free)
+done: {'ok': 40}, cost $3.5722
+
+E:\Dataset\output\websiteAPI\o_bbox_v21_hard40
+samples: 40  statuses: {'ok': 40}
+parse success: 40/40 finished (100.0%)
+objects: 210, boxes outside frame: 0
+tokens: input_tokens=80, cache_creation_input_tokens=366967, cache_read_input_tokens=267026, output_tokens=28687
+(cli backend: cost is the API list-price equivalent reported by claude -p, not billed)
+cost: $3.5722 total, $0.0893/sample -> ~$108.51 for 1215 samples at this rate
