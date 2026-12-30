@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "vision-mcp": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "vision-mcp"]
+    }
+  }
+}
